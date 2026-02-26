@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniPath Global — Study Abroad Guide 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0a0e1a;
+  --cream: #faf8f3;
+  --gold: #d4a843;
+  --gold-light: #f0c96a;
+  --teal: #0f7b6c;
+  --teal-light: #e0f5f2;
+  --coral: #e05c4b;
+  --blue: #1a3a6b;
+  --blue-light: #e8eef8;
+  --gray: #6b7280;
+  --border: #e8e4da;
+  --card: #ffffff;
+  --shadow: 0 4px 24px rgba(10,14,26,0.08);
+  --shadow-lg: 0 12px 48px rgba(10,14,26,0.15);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+/* SCROLLBAR */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(250,248,243,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 24px}
+.nav-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;gap:8px;height:64px}
+.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.logo-icon{width:32px;height:32px;background:linear-gradient(135deg,var(--teal),var(--blue));border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px}
+.nav-links{display:flex;gap:4px}
+.nav-link{padding:8px 14px;border-radius:8px;font-size:14px;font-weight:500;color:var(--gray);cursor:pointer;transition:all .2s;border:none;background:none;white-space:nowrap}
+.nav-link:hover,.nav-link.active{color:var(--ink);background:var(--teal-light)}
+.nav-cta{background:var(--teal);color:#fff;padding:8px 18px;border-radius:8px;font-size:14px;font-weight:600;border:none;cursor:pointer;transition:all .2s;margin-left:8px}
+.nav-cta:hover{background:var(--blue)}
+.lang-btn{padding:6px 10px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;border:1px solid var(--border);background:var(--cream);color:var(--gray);transition:all .2s;margin-left:2px}
+.lang-btn.active{border-color:var(--teal);color:var(--teal);background:var(--teal-light)}
+.whatsapp-float{position:fixed;bottom:24px;right:24px;z-index:999;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s}
+.whatsapp-float:hover{transform:scale(1.1)}
+
+/* PAGES */
+.page{display:none;min-height:100vh;padding-top:64px}
+.page.active{display:block}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--ink) 0%,var(--blue) 60%,#0f4c5c 100%);padding:100px 24px 80px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(212,168,67,.15) 0%,transparent 70%);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:-80px;left:-80px;width:400px;height:400px;background:radial-gradient(circle,rgba(15,123,108,.2) 0%,transparent 70%);pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(212,168,67,.15);border:1px solid rgba(212,168,67,.3);color:var(--gold-light);padding:6px 14px;border-radius:20px;font-size:13px;font-weight:500;margin-bottom:24px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,72px);font-weight:900;color:#fff;line-height:1.05;margin-bottom:20px;position:relative;z-index:1}
+.hero h1 span{color:var(--gold-light)}
+.hero p{font-size:18px;color:rgba(255,255,255,.75);max-width:600px;margin:0 auto 40px;line-height:1.6;position:relative;z-index:1}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+.btn-primary{background:var(--gold);color:var(--ink);padding:14px 32px;border-radius:10px;font-size:16px;font-weight:700;border:none;cursor:pointer;transition:all .2s}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:#fff;padding:14px 32px;border-radius:10px;font-size:16px;font-weight:600;border:2px solid rgba(255,255,255,.3);cursor:pointer;transition:all .2s}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.hero-stats{display:flex;gap:40px;justify-content:center;margin-top:60px;flex-wrap:wrap;position:relative;z-index:1}
+.hero-stat{text-align:center}
+.hero-stat-num{font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--gold-light)}
+.hero-stat-label{font-size:13px;color:rgba(255,255,255,.6);margin-top:4px}
+
+/* SECTION */
+.section{max-width:1400px;margin:0 auto;padding:60px 24px}
+.section-title{font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:var(--ink);margin-bottom:8px}
+.section-sub{font-size:16px;color:var(--gray);margin-bottom:40px}
+
+/* FILTERS */
+.filter-bar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px;padding:20px;background:#fff;border-radius:16px;border:1px solid var(--border);box-shadow:var(--shadow)}
+.filter-group{display:flex;flex-direction:column;gap:6px;flex:1;min-width:140px}
+.filter-label{font-size:11px;font-weight:600;color:var(--gray);text-transform:uppercase;letter-spacing:.5px}
+.filter-select{padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--cream);font-size:14px;color:var(--ink);font-family:'DM Sans',sans-serif;cursor:pointer}
+.filter-input{padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--cream);font-size:14px;color:var(--ink);font-family:'DM Sans',sans-serif}
+.filter-btn{background:var(--teal);color:#fff;padding:8px 20px;border-radius:8px;border:none;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;align-self:flex-end}
+.filter-btn:hover{background:var(--blue)}
+
+/* UNI GRID */
+.uni-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px}
+.uni-card{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);transition:all .3s;cursor:pointer}
+.uni-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.uni-card-img{height:180px;background:linear-gradient(135deg,var(--blue),var(--teal));position:relative;overflow:hidden}
+.uni-card-img img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.uni-card-img-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(10,14,26,.7))}
+.uni-card-rank{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--ink);font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px}
+.uni-card-country{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.5);color:#fff;font-size:12px;padding:4px 10px;border-radius:20px}
+.uni-card-body{padding:20px}
+.uni-card-header{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}
+.uni-logo{width:48px;height:48px;border-radius:10px;background:var(--cream);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;overflow:hidden}
+.uni-logo img{width:100%;height:100%;object-fit:contain;padding:4px}
+.uni-name{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--ink);line-height:1.2}
+.uni-location{font-size:13px;color:var(--gray);margin-top:2px}
+.uni-badge{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:var(--teal);font-weight:600;margin-top:6px}
+.uni-meta{display:flex;gap:16px;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin:12px 0}
+.uni-meta-item{text-align:center;flex:1}
+.uni-meta-val{font-size:16px;font-weight:700;color:var(--ink)}
+.uni-meta-key{font-size:11px;color:var(--gray);margin-top:2px}
+.uni-tags{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tag{font-size:11px;padding:4px 10px;border-radius:20px;font-weight:500}
+.tag-teal{background:var(--teal-light);color:var(--teal)}
+.tag-blue{background:var(--blue-light);color:var(--blue)}
+.tag-gold{background:#fef3cd;color:#856404}
+.uni-card-footer{display:flex;gap:8px;margin-top:12px}
+.btn-sm{flex:1;padding:9px;border-radius:8px;font-size:13px;font-weight:600;border:none;cursor:pointer;transition:all .2s}
+.btn-sm-primary{background:var(--teal);color:#fff}
+.btn-sm-primary:hover{background:var(--blue)}
+.btn-sm-outline{background:var(--cream);color:var(--ink);border:1px solid var(--border)}
+.btn-sm-outline:hover{border-color:var(--teal);color:var(--teal)}
+.scholarship-prob{display:flex;align-items:center;gap:8px;margin-top:8px;padding:8px 12px;background:var(--teal-light);border-radius:8px}
+.prob-bar{flex:1;height:6px;background:#c8e6e2;border-radius:3px;overflow:hidden}
+.prob-fill{height:100%;background:var(--teal);border-radius:3px;transition:width .5s}
+.prob-text{font-size:12px;font-weight:700;color:var(--teal);white-space:nowrap}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(10,14,26,.7);z-index:2000;display:flex;align-items:flex-start;justify-content:center;padding:20px;overflow-y:auto;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{background:#fff;border-radius:24px;width:100%;max-width:900px;margin:auto;overflow:hidden;transform:translateY(20px);transition:transform .3s}
+.modal-overlay.open .modal{transform:translateY(0)}
+.modal-hero{height:260px;position:relative;overflow:hidden}
+.modal-hero img{width:100%;height:100%;object-fit:cover}
+.modal-hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 30%,rgba(10,14,26,.85))}
+.modal-hero-content{position:absolute;bottom:0;left:0;right:0;padding:24px}
+.modal-close{position:absolute;top:16px;right:16px;background:rgba(255,255,255,.9);border:none;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:1}
+.modal-body{padding:32px}
+.modal-title{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:#fff;margin-bottom:6px}
+.modal-location{font-size:15px;color:rgba(255,255,255,.8);display:flex;align-items:center;gap:6px}
+.modal-verify{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.verify-badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:5px 12px;border-radius:20px;font-weight:600}
+.verify-green{background:#d4edda;color:#155724}
+.verify-blue{background:var(--blue-light);color:var(--blue)}
+.modal-tabs{display:flex;gap:4px;border-bottom:2px solid var(--border);margin-bottom:24px;overflow-x:auto}
+.modal-tab{padding:10px 18px;border:none;background:none;font-size:14px;font-weight:500;color:var(--gray);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .2s;white-space:nowrap}
+.modal-tab.active{color:var(--teal);border-bottom-color:var(--teal);font-weight:700}
+.tab-content{display:none}
+.tab-content.active{display:block}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-bottom:24px}
+.info-box{background:var(--cream);border-radius:12px;padding:16px;border:1px solid var(--border)}
+.info-box-icon{font-size:22px;margin-bottom:8px}
+.info-box-val{font-size:20px;font-weight:700;color:var(--ink);font-family:'Playfair Display',serif}
+.info-box-key{font-size:12px;color:var(--gray);margin-top:4px}
+.scholarship-card{background:linear-gradient(135deg,var(--teal),var(--blue));border-radius:16px;padding:20px;color:#fff;margin-bottom:16px}
+.scholarship-name{font-size:17px;font-weight:700;margin-bottom:6px}
+.scholarship-detail{font-size:13px;opacity:.85;line-height:1.6}
+.scholarship-amount{font-size:24px;font-weight:700;font-family:'Playfair Display',serif;color:var(--gold-light);margin:8px 0}
+.req-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.req-item{display:flex;align-items:flex-start;gap:10px;padding:12px;background:var(--cream);border-radius:10px;font-size:14px}
+.req-icon{font-size:16px;flex-shrink:0}
+.apply-btn{width:100%;padding:16px;background:var(--teal);color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer;transition:all .2s;margin-top:20px}
+.apply-btn:hover{background:var(--blue)}
+
+/* CALCULATOR */
+.calc-wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+@media(max-width:768px){.calc-wrap{grid-template-columns:1fr}}
+.calc-form{background:#fff;border-radius:20px;padding:32px;border:1px solid var(--border);box-shadow:var(--shadow)}
+.progress-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.progress-label{font-size:14px;font-weight:600;color:var(--teal)}
+.progress-track{height:8px;background:var(--border);border-radius:4px;margin-bottom:24px;overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));border-radius:4px;transition:width .4s}
+.form-group{margin-bottom:20px}
+.form-label{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.form-input{width:100%;padding:12px 16px;border:2px solid var(--border);border-radius:10px;font-size:15px;font-family:'DM Sans',sans-serif;transition:border-color .2s;background:#fff}
+.form-input:focus{outline:none;border-color:var(--teal)}
+.form-select{width:100%;padding:12px 16px;border:2px solid var(--border);border-radius:10px;font-size:15px;font-family:'DM Sans',sans-serif;background:#fff;cursor:pointer}
+.form-select:focus{outline:none;border-color:var(--teal)}
+.calc-result{background:var(--ink);border-radius:20px;padding:32px;color:#fff;position:sticky;top:84px}
+.result-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--gold-light);margin-bottom:24px}
+.chance-circle{text-align:center;margin:24px 0}
+.chance-ring{width:140px;height:140px;margin:0 auto}
+.chance-ring svg{width:100%;height:100%}
+.chance-text{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;fill:var(--gold-light)}
+.chance-label{font-size:12px;fill:rgba(255,255,255,.6)}
+.chance-ring-bg{fill:none;stroke:rgba(255,255,255,.1);stroke-width:10}
+.chance-ring-fill{fill:none;stroke:var(--gold);stroke-width:10;stroke-linecap:round;stroke-dasharray:339.3;stroke-dashoffset:339.3;transition:stroke-dashoffset 1s ease;transform:rotate(-90deg);transform-origin:50% 50%}
+.result-status{text-align:center;font-size:20px;font-weight:700;margin-bottom:16px}
+.tip-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.tip-item{display:flex;align-items:flex-start;gap:10px;padding:12px;background:rgba(255,255,255,.08);border-radius:10px;font-size:13px;line-height:1.5}
+.tip-icon{flex-shrink:0;font-size:16px}
+.deadline-box{background:rgba(212,168,67,.15);border:1px solid rgba(212,168,67,.3);border-radius:10px;padding:14px;margin-top:16px}
+.deadline-title{font-size:12px;font-weight:700;color:var(--gold-light);text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px}
+.deadline-item{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.deadline-item:last-child{border-bottom:none}
+
+/* COUNTRIES */
+.country-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.country-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);cursor:pointer;transition:all .3s}
+.country-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.country-header{padding:20px;display:flex;align-items:center;gap:14px}
+.country-flag{font-size:36px}
+.country-name{font-size:18px;font-weight:700;font-family:'Playfair Display',serif}
+.country-visa{font-size:12px;color:var(--teal);font-weight:600}
+.country-body{padding:0 20px 20px}
+.country-stat-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px}
+.country-stat-row:last-child{border-bottom:none}
+.country-stat-key{color:var(--gray)}
+.country-stat-val{font-weight:600;color:var(--ink)}
+
+/* ROADMAP */
+.roadmap-wrap{background:#fff;border-radius:20px;padding:32px;border:1px solid var(--border);box-shadow:var(--shadow)}
+.roadmap-title{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;margin-bottom:24px}
+.roadmap-form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:16px;margin-bottom:32px;align-items:flex-end}
+@media(max-width:768px){.roadmap-form{grid-template-columns:1fr 1fr}}
+.timeline{position:relative;padding-left:32px}
+.timeline::before{content:'';position:absolute;left:14px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--teal),var(--gold))}
+.timeline-item{position:relative;margin-bottom:28px}
+.timeline-dot{position:absolute;left:-26px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 0 0 2px var(--teal)}
+.timeline-month{font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
+.timeline-task{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.timeline-note{font-size:13px;color:var(--gray)}
+.timeline-dot.gold{background:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.timeline-dot.coral{background:var(--coral);box-shadow:0 0 0 2px var(--coral)}
+
+/* PREMIUM */
+.premium-section{background:linear-gradient(135deg,var(--ink),var(--blue));padding:80px 24px;text-align:center}
+.premium-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:900px;margin:40px auto 0}
+.premium-card{border-radius:20px;padding:32px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);text-align:left;transition:all .3s}
+.premium-card:hover,.premium-card.featured{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+.premium-card.featured{border-color:var(--gold)}
+.plan-name{font-size:20px;font-weight:700;color:#fff;margin-bottom:4px}
+.plan-price{font-family:'Playfair Display',serif;font-size:40px;font-weight:900;color:var(--gold-light);margin:12px 0}
+.plan-price span{font-size:16px;color:rgba(255,255,255,.5)}
+.plan-features{list-style:none;display:flex;flex-direction:column;gap:10px;margin:20px 0}
+.plan-feature{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,.8)}
+.plan-feature::before{content:'✓';color:var(--gold-light);font-weight:700;flex-shrink:0}
+.plan-btn{width:100%;padding:14px;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer;transition:all .2s;border:none}
+.plan-btn-gold{background:var(--gold);color:var(--ink)}
+.plan-btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.3)}
+.plan-btn-gold:hover{background:var(--gold-light)}
+.plan-btn-outline:hover{background:rgba(255,255,255,.1)}
+
+/* MAP SECTION */
+.map-section{background:#fff;border:1px solid var(--border);border-radius:20px;overflow:hidden;margin-bottom:40px}
+.map-header{padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.map-placeholder{height:400px;background:linear-gradient(135deg,#0f2744,#0f4c5c);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.map-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:40px 40px}
+.map-dot{position:absolute;width:12px;height:12px;background:var(--gold);border-radius:50%;border:2px solid #fff;cursor:pointer;transition:transform .2s;box-shadow:0 0 10px rgba(212,168,67,.5)}
+.map-dot:hover{transform:scale(1.5)}
+.map-dot-label{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:rgba(10,14,26,.9);color:#fff;font-size:11px;padding:3px 8px;border-radius:4px;white-space:nowrap;margin-bottom:4px;display:none}
+.map-dot:hover .map-dot-label{display:block}
+.map-legend{padding:16px 24px;display:flex;gap:20px;flex-wrap:wrap;border-top:1px solid var(--border)}
+.map-legend-item{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--gray)}
+.map-legend-dot{width:10px;height:10px;border-radius:50%;background:var(--gold)}
+
+/* DOC BUILDER */
+.doc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.doc-tab{padding:10px 20px;border-radius:10px;border:2px solid var(--border);background:#fff;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;color:var(--gray)}
+.doc-tab.active{border-color:var(--teal);color:var(--teal);background:var(--teal-light)}
+.doc-builder{background:#fff;border-radius:20px;padding:32px;border:1px solid var(--border);box-shadow:var(--shadow)}
+.doc-preview{background:var(--cream);border:1px solid var(--border);border-radius:12px;padding:24px;font-family:'Playfair Display',serif;line-height:1.7;color:var(--ink);min-height:300px;white-space:pre-wrap;font-size:15px}
+.btn-generate{background:linear-gradient(135deg,var(--teal),var(--blue));color:#fff;padding:12px 28px;border-radius:10px;border:none;font-size:15px;font-weight:700;cursor:pointer;transition:all .2s;margin-top:16px}
+.btn-generate:hover{opacity:.9;transform:translateY(-1px)}
+.wa-btn{background:#25D366;color:#fff;padding:12px 28px;border-radius:10px;border:none;font-size:15px;font-weight:700;cursor:pointer;transition:all .2s;margin-top:8px;display:inline-flex;align-items:center;gap:8px}
+.wa-btn:hover{background:#1da851}
+textarea.form-input{resize:vertical;min-height:100px}
+
+/* LOADING */
+.spinner{display:inline-block;width:20px;height:20px;border:3px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;margin-right:8px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.fade-up{animation:fadeUp .5s ease both}
+
+/* TOAST */
+.toast{position:fixed;bottom:90px;right:24px;background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;font-weight:500;z-index:3000;transform:translateX(200%);transition:transform .3s}
+.toast.show{transform:translateX(0)}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hero h1{font-size:36px}
+  .uni-grid{grid-template-columns:1fr}
+  .calc-wrap{grid-template-columns:1fr}
+  .roadmap-form{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="nav-inner">
+  <a class="logo" href="#" onclick="showPage('home')">
+    <div class="logo-icon">🎓</div>
+    UniPath Global
+  </a>
+  <div class="nav-links">
+    <button class="nav-link active" onclick="showPage('home')" data-page="home" data-i18n="nav_home">Home</button>
+    <button class="nav-link" onclick="showPage('universities')" data-page="universities" data-i18n="nav_unis">Universities</button>
+    <button class="nav-link" onclick="showPage('countries')" data-page="countries" data-i18n="nav_countries">Countries</button>
+    <button class="nav-link" onclick="showPage('calculator')" data-page="calculator" data-i18n="nav_calc">Chances</button>
+    <button class="nav-link" onclick="showPage('roadmap')" data-page="roadmap" data-i18n="nav_roadmap">Roadmap</button>
+    <button class="nav-link" onclick="showPage('documents')" data-page="documents" data-i18n="nav_docs">Documents</button>
+  </div>
+  <div style="display:flex;gap:4px;margin-left:8px">
+    <button class="lang-btn active" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('ru')">RU</button>
+    <button class="lang-btn" onclick="setLang('ky')">KY</button>
+  </div>
+  <button class="nav-cta" onclick="showPage('premium')" data-i18n="nav_premium">Premium ⭐</button>
+</div>
+</nav>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/996553373812" target="_blank" class="whatsapp-float" title="WhatsApp">💬</a>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="uniModal" onclick="closeModalOutside(event)">
+  <div class="modal" id="modalContent"></div>
+</div>
+
+<!-- HOME PAGE -->
+<div class="page active" id="page-home">
+  <div class="hero">
+    <div class="hero-badge">✦ <span data-i18n="hero_badge">Official Data Verified 2026</span> ✦</div>
+    <h1 data-i18n-html="hero_title">Your Path to the <span>World's Best</span><br>Universities Starts Here</h1>
+    <p data-i18n="hero_sub">Discover 70+ top universities, calculate your admission chances, generate your application roadmap — all in one place.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="showPage('universities')" data-i18n="hero_btn1">Explore Universities</button>
+      <button class="btn-outline" onclick="showPage('calculator')" data-i18n="hero_btn2">Check My Chances</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num">70+</div><div class="hero-stat-label" data-i18n="stat1">Top Universities</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">30+</div><div class="hero-stat-label" data-i18n="stat2">Countries</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">500+</div><div class="hero-stat-label" data-i18n="stat3">Scholarships</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">2026</div><div class="hero-stat-label" data-i18n="stat4">Updated Data</div></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title" data-i18n="featured_title">Featured Universities</h2>
+    <p class="section-sub" data-i18n="featured_sub">Hand-picked top institutions with full scholarship opportunities</p>
+    <div class="uni-grid" id="featuredGrid"></div>
+    <div style="text-align:center;margin-top:32px">
+      <button class="btn-primary" onclick="showPage('universities')" data-i18n="view_all">View All 70 Universities →</button>
+    </div>
+  </div>
+</div>
+
+<!-- UNIVERSITIES PAGE -->
+<div class="page" id="page-universities">
+  <div class="section">
+    <h2 class="section-title" data-i18n="unis_title">70 Top Universities 2026</h2>
+    <p class="section-sub" data-i18n="unis_sub">Filter by country, budget, IELTS score and see scholarship probability</p>
+
+    <div class="filter-bar">
+      <div class="filter-group">
+        <label class="filter-label" data-i18n="f_country">Country</label>
+        <select class="filter-select" id="filterCountry" onchange="applyFilters()">
+          <option value="">All Countries</option>
+          <option value="USA">🇺🇸 USA</option>
+          <option value="UK">🇬🇧 UK</option>
+          <option value="Germany">🇩🇪 Germany</option>
+          <option value="Canada">🇨🇦 Canada</option>
+          <option value="Australia">🇦🇺 Australia</option>
+          <option value="Netherlands">🇳🇱 Netherlands</option>
+          <option value="France">🇫🇷 France</option>
+          <option value="Sweden">🇸🇪 Sweden</option>
+          <option value="Switzerland">🇨🇭 Switzerland</option>
+          <option value="Singapore">🇸🇬 Singapore</option>
+          <option value="Japan">🇯🇵 Japan</option>
+          <option value="China">🇨🇳 China</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label class="filter-label" data-i18n="f_degree">Degree</label>
+        <select class="filter-select" id="filterDegree" onchange="applyFilters()">
+          <option value="">All Degrees</option>
+          <option value="Bachelor">Bachelor</option>
+          <option value="Master">Master</option>
+          <option value="PhD">PhD / Doctorate</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label class="filter-label">IELTS</label>
+        <input type="number" class="filter-input" id="filterIelts" placeholder="e.g. 6.5" min="0" max="9" step=".5" onchange="applyFilters()">
+      </div>
+      <div class="filter-group">
+        <label class="filter-label" data-i18n="f_budget">Budget (USD/year)</label>
+        <select class="filter-select" id="filterBudget" onchange="applyFilters()">
+          <option value="">Any Budget</option>
+          <option value="0">Free / Scholarship Only</option>
+          <option value="10000">Under $10,000</option>
+          <option value="20000">Under $20,000</option>
+          <option value="40000">Under $40,000</option>
+          <option value="60000">Under $60,000</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label class="filter-label" data-i18n="f_sort">Sort by</label>
+        <select class="filter-select" id="filterSort" onchange="applyFilters()">
+          <option value="rank">QS Ranking</option>
+          <option value="acceptance">Acceptance Rate</option>
+          <option value="scholarship">Scholarship %</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <button class="filter-btn" onclick="resetFilters()" data-i18n="f_reset">Reset</button>
+      </div>
+    </div>
+
+    <div id="uniCount" style="font-size:14px;color:var(--gray);margin-bottom:16px"></div>
+    <div class="uni-grid" id="allUniGrid"></div>
+  </div>
+</div>
+
+<!-- COUNTRIES PAGE -->
+<div class="page" id="page-countries">
+  <div class="section">
+    <h2 class="section-title" data-i18n="countries_title">Study Destinations 2026</h2>
+    <p class="section-sub" data-i18n="countries_sub">Cost of living, part-time work rules, visa process for each country</p>
+    <div class="country-grid" id="countryGrid"></div>
+  </div>
+</div>
+
+<!-- CALCULATOR PAGE -->
+<div class="page" id="page-calculator">
+  <div class="section">
+    <h2 class="section-title" data-i18n="calc_title">🎯 Admission Chances Calculator</h2>
+    <p class="section-sub" data-i18n="calc_sub">Fill in your profile and get instant admission probability with tips</p>
+    <div class="calc-wrap">
+      <div class="calc-form">
+        <div class="progress-header">
+          <span class="progress-label" id="progressLabel">Question 1 of 6</span>
+          <span style="font-size:13px;color:var(--gray)" id="progressPct">0%</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+
+        <div class="form-group">
+          <label class="form-label" data-i18n="calc_uni">🏛 University</label>
+          <select class="form-select" id="calcUni" onchange="updateCalcProgress();recalc()">
+            <option value="">Select University</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="calc_degree">🎓 Degree Level</label>
+          <select class="form-select" id="calcDegree" onchange="updateCalcProgress();recalc()">
+            <option value="">Select Degree</option>
+            <option value="Bachelor">Bachelor</option>
+            <option value="Master">Master</option>
+            <option value="PhD">PhD / Doctorate</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="calc_gpa">📊 GPA (0 - 4.0 scale)</label>
+          <input type="number" class="form-input" id="calcGpa" placeholder="e.g. 3.7" min="0" max="4" step=".1" oninput="updateCalcProgress();recalc()">
+        </div>
+        <div class="form-group">
+          <label class="form-label">📝 IELTS Score</label>
+          <input type="number" class="form-input" id="calcIelts" placeholder="e.g. 7.0" min="0" max="9" step=".5" oninput="updateCalcProgress();recalc()">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="calc_activities">🏆 Extracurricular Activities</label>
+          <select class="form-select" id="calcActivities" onchange="updateCalcProgress();recalc()">
+            <option value="">Select Level</option>
+            <option value="1">None</option>
+            <option value="2">Basic (1-2 clubs)</option>
+            <option value="3">Moderate (volunteer, sport)</option>
+            <option value="4">Strong (leadership, competition)</option>
+            <option value="5">Outstanding (national/international)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="calc_rec">📩 Recommendation Letters</label>
+          <select class="form-select" id="calcRec" onchange="updateCalcProgress();recalc()">
+            <option value="">Select Quality</option>
+            <option value="1">Weak / Generic</option>
+            <option value="2">Average</option>
+            <option value="3">Good</option>
+            <option value="4">Excellent (professor/employer)</option>
+          </select>
+        </div>
+        <button class="btn-generate" onclick="recalc()" data-i18n="calc_btn">Calculate My Chances →</button>
+      </div>
+      <div class="calc-result" id="calcResult">
+        <div class="result-title" data-i18n="result_title">Your Admission Analysis</div>
+        <div style="text-align:center;color:rgba(255,255,255,.5);font-size:15px;margin-top:60px" id="resultEmpty" data-i18n="result_empty">Fill in your profile to see results</div>
+        <div id="resultContent" style="display:none">
+          <div class="chance-circle">
+            <svg class="chance-ring" viewBox="0 0 120 120">
+              <circle class="chance-ring-bg" cx="60" cy="60" r="54"/>
+              <circle class="chance-ring-fill" id="chanceRing" cx="60" cy="60" r="54"/>
+              <text class="chance-text" x="60" y="55" text-anchor="middle" dominant-baseline="middle" id="chanceNum">0%</text>
+              <text class="chance-label" x="60" y="72" text-anchor="middle" id="chanceStatus">--</text>
+            </svg>
+          </div>
+          <div class="result-status" id="resultStatus"></div>
+          <ul class="tip-list" id="tipList"></ul>
+          <div class="deadline-box">
+            <div class="deadline-title" data-i18n="deadlines">Key Deadlines</div>
+            <div id="deadlineList"></div>
+          </div>
+          <button class="wa-btn" onclick="contactWhatsApp()" style="width:100%;justify-content:center;margin-top:16px">
+            💬 <span data-i18n="get_advice">Get Expert Advice</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ROADMAP PAGE -->
+<div class="page" id="page-roadmap">
+  <div class="section">
+    <h2 class="section-title" data-i18n="roadmap_title">📅 Application Roadmap Generator</h2>
+    <p class="section-sub" data-i18n="roadmap_sub">Automatic personalized timeline for your application journey</p>
+    <div class="roadmap-wrap">
+      <div class="roadmap-form">
+        <div class="filter-group">
+          <label class="filter-label" data-i18n="rm_country">Country</label>
+          <select class="filter-select" id="rmCountry">
+            <option value="USA">🇺🇸 USA</option>
+            <option value="UK">🇬🇧 UK</option>
+            <option value="Germany">🇩🇪 Germany</option>
+            <option value="Canada">🇨🇦 Canada</option>
+            <option value="Australia">🇦🇺 Australia</option>
+            <option value="Netherlands">🇳🇱 Netherlands</option>
+            <option value="France">🇫🇷 France</option>
+            <option value="Sweden">🇸🇪 Sweden</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label" data-i18n="rm_degree">Degree</label>
+          <select class="filter-select" id="rmDegree">
+            <option value="Bachelor">Bachelor</option>
+            <option value="Master">Master</option>
+            <option value="PhD">PhD</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label class="filter-label" data-i18n="rm_intake">Intake</label>
+          <select class="filter-select" id="rmIntake">
+            <option value="Fall">Fall 2026 (Sep)</option>
+            <option value="Spring">Spring 2027 (Jan)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <button class="filter-btn" onclick="generateRoadmap()" data-i18n="rm_generate">Generate →</button>
+        </div>
+      </div>
+      <div id="roadmapOutput" style="display:none">
+        <div id="timelineContent"></div>
+      </div>
+      <div id="roadmapEmpty" style="color:var(--gray);text-align:center;padding:40px" data-i18n="rm_empty">
+        Select your destination and click Generate to see your personalized roadmap
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DOCUMENTS PAGE -->
+<div class="page" id="page-documents">
+  <div class="section">
+    <h2 class="section-title" data-i18n="docs_title">📄 Document Builder</h2>
+    <p class="section-sub" data-i18n="docs_sub">Generate professional documents for your application</p>
+    <div class="doc-tabs">
+      <button class="doc-tab active" onclick="switchDocTab('sop')" data-i18n="doc_sop">Motivation Letter</button>
+      <button class="doc-tab" onclick="switchDocTab('cv')" data-i18n="doc_cv">Europass CV</button>
+      <button class="doc-tab" onclick="switchDocTab('visa')" data-i18n="doc_visa">Visa Cover Letter</button>
+      <button class="doc-tab" onclick="switchDocTab('ielts')" data-i18n="doc_ielts">IELTS Study Plan</button>
+    </div>
+    <div class="doc-builder">
+      <div id="docFormSop">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+          <div class="form-group">
+            <label class="form-label" data-i18n="doc_yourname">Your Full Name</label>
+            <input class="form-input" id="sopName" placeholder="e.g. Aizat Mamytbekov" data-i18n-ph="name_ph">
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="doc_uniname">University Name</label>
+            <input class="form-input" id="sopUni" placeholder="e.g. University of Amsterdam">
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="doc_program">Program / Field</label>
+            <input class="form-input" id="sopProgram" placeholder="e.g. Computer Science">
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="doc_degree2">Degree Level</label>
+            <select class="form-select" id="sopDegree">
+              <option>Master's</option><option>Bachelor's</option><option>PhD</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="doc_why">Why this university / program? (your ideas)</label>
+          <textarea class="form-input" id="sopWhy" rows="3" placeholder="e.g. I am passionate about AI research and this program offers..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="doc_goals">Career goals</label>
+          <textarea class="form-input" id="sopGoals" rows="2" placeholder="e.g. I aim to work in data science at an international company..."></textarea>
+        </div>
+        <button class="btn-generate" onclick="generateSOP()">✨ <span data-i18n="generate">Generate Motivation Letter</span></button>
+      </div>
+      <div id="docFormCv" style="display:none">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+          <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" id="cvName" placeholder="Your full name"></div>
+          <div class="form-group"><label class="form-label">Email</label><input class="form-input" id="cvEmail" placeholder="your@email.com"></div>
+          <div class="form-group"><label class="form-label">Phone</label><input class="form-input" id="cvPhone" placeholder="+996..."></div>
+          <div class="form-group"><label class="form-label">Nationality</label><input class="form-input" id="cvNationality" placeholder="Kyrgyz"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Education Background</label><textarea class="form-input" id="cvEdu" rows="2" placeholder="Bachelor in Economics, AUCA, 2020-2024, GPA 3.8"></textarea></div>
+        <div class="form-group"><label class="form-label">Work / Internship Experience</label><textarea class="form-input" id="cvWork" rows="2" placeholder="Junior Analyst, ABC Company, 2023-2024"></textarea></div>
+        <div class="form-group"><label class="form-label">Skills & Languages</label><textarea class="form-input" id="cvSkills" rows="2" placeholder="Python, Excel; Kyrgyz(native), Russian(C2), English(B2)"></textarea></div>
+        <button class="btn-generate" onclick="generateCV()">✨ Generate Europass CV Template</button>
+      </div>
+      <div id="docFormVisa" style="display:none">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+          <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" id="visaName" placeholder="Your name"></div>
+          <div class="form-group"><label class="form-label">Destination Country</label>
+            <select class="form-select" id="visaCountry"><option>Germany</option><option>Netherlands</option><option>France</option><option>UK</option><option>USA</option><option>Canada</option><option>Australia</option></select>
+          </div>
+          <div class="form-group"><label class="form-label">University Accepted To</label><input class="form-input" id="visaUni" placeholder="University name"></div>
+          <div class="form-group"><label class="form-label">Program Start Date</label><input class="form-input" id="visaDate" placeholder="September 1, 2026"></div>
+        </div>
+        <button class="btn-generate" onclick="generateVisa()">✨ Generate Visa Cover Letter</button>
+      </div>
+      <div id="docFormIelts" style="display:none">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px">
+          <div class="form-group"><label class="form-label">Current IELTS Score (or estimated)</label><input class="form-input" id="ieltsCurrentScore" placeholder="e.g. 5.5" type="number" step=".5"></div>
+          <div class="form-group"><label class="form-label">Target Score</label><input class="form-input" id="ieltsTarget" placeholder="e.g. 7.0" type="number" step=".5"></div>
+          <div class="form-group"><label class="form-label">Exam Date</label><input class="form-input" id="ieltsDate" type="date"></div>
+          <div class="form-group"><label class="form-label">Weakest Skill</label>
+            <select class="form-select" id="ieltsWeak"><option>Writing</option><option>Reading</option><option>Listening</option><option>Speaking</option></select>
+          </div>
+        </div>
+        <button class="btn-generate" onclick="generateIeltsPlan()">✨ Generate IELTS Study Plan</button>
+      </div>
+      <div class="doc-preview" id="docPreview" style="display:none"></div>
+      <div style="display:none;gap:12px;margin-top:16px;flex-wrap:wrap" id="docActions">
+        <button class="btn-sm btn-sm-outline" onclick="copyDoc()" style="flex:0 0 auto;padding:10px 20px">📋 Copy</button>
+        <button class="wa-btn" onclick="sendDocWhatsApp()" style="margin:0">💬 Send via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PREMIUM PAGE -->
+<div class="page" id="page-premium">
+  <div class="premium-section">
+    <div style="max-width:700px;margin:0 auto">
+      <div class="hero-badge" style="margin-bottom:16px">⭐ Premium Plans</div>
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,52px);font-weight:900;color:#fff;margin-bottom:16px" data-i18n="prem_title">Unlock Your Full<br><span style="color:var(--gold-light)">Application Potential</span></h2>
+      <p style="color:rgba(255,255,255,.7);font-size:17px" data-i18n="prem_sub">Step-by-step guidance, AI-powered documents, and expert mentorship</p>
+    </div>
+    <div class="premium-cards">
+      <div class="premium-card">
+        <div style="font-size:28px;margin-bottom:12px">🥈</div>
+        <div class="plan-name">Premium</div>
+        <div style="font-size:13px;color:rgba(255,255,255,.5);margin-bottom:8px" data-i18n="p_for">For students planning to study abroad</div>
+        <div class="plan-price">$29<span>/month</span></div>
+        <ul class="plan-features">
+          <li class="plan-feature" data-i18n="pf1">Step-by-step guide for Germany (5 universities)</li>
+          <li class="plan-feature" data-i18n="pf2">Motivation letter template + example</li>
+          <li class="plan-feature" data-i18n="pf3">Europass CV template + guide</li>
+          <li class="plan-feature" data-i18n="pf4">IELTS prep plan (7-8 band)</li>
+          <li class="plan-feature" data-i18n="pf5">Visa document checklist</li>
+          <li class="plan-feature" data-i18n="pf6">Application deadline calendar</li>
+        </ul>
+        <button class="plan-btn plan-btn-outline" onclick="contactWhatsApp()" data-i18n="p_start">Get Started</button>
+      </div>
+      <div class="premium-card featured">
+        <div style="display:flex;justify-content:space-between;align-items:start">
+          <div style="font-size:28px;margin-bottom:12px">🥇</div>
+          <span style="background:var(--gold);color:var(--ink);font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px" data-i18n="popular">POPULAR</span>
+        </div>
+        <div class="plan-name">Pro</div>
+        <div style="font-size:13px;color:rgba(255,255,255,.5);margin-bottom:8px" data-i18n="p_for2">Full application support</div>
+        <div class="plan-price">$59<span>/month</span></div>
+        <ul class="plan-features">
+          <li class="plan-feature" data-i18n="pro1">10 university analysis + admission scoring</li>
+          <li class="plan-feature" data-i18n="pro2">Personal motivation strategy</li>
+          <li class="plan-feature" data-i18n="pro3">SOP brainstorming (structure created for you)</li>
+          <li class="plan-feature" data-i18n="pro4">Interview prep questions</li>
+          <li class="plan-feature" data-i18n="pro5">Scholarship search plan</li>
+          <li class="plan-feature" data-i18n="pro6">Visa cover letter template</li>
+          <li class="plan-feature" data-i18n="pro7">WhatsApp mentor support</li>
+        </ul>
+        <button class="plan-btn plan-btn-gold" onclick="contactWhatsApp()" data-i18n="p_start2">Start Pro Plan →</button>
+      </div>
+    </div>
+    <div style="margin-top:40px;color:rgba(255,255,255,.5);font-size:14px" data-i18n="prem_contact">
+      Questions? Contact us: <a href="https://wa.me/996553373812" style="color:var(--gold-light)">WhatsApp +996 553 373 812</a>
+    </div>
+  </div>
+
+  <!-- MAP SECTION -->
+  <div class="section">
+    <h2 class="section-title" data-i18n="map_title">Universities on the Map</h2>
+    <p class="section-sub" data-i18n="map_sub">Click on a dot to see the university</p>
+    <div class="map-section">
+      <div class="map-placeholder">
+        <div class="map-grid"></div>
+        <div id="mapDots"></div>
+        <div style="position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.4);font-size:13px">🌍 Interactive University Map</div>
+      </div>
+      <div class="map-legend">
+        <div class="map-legend-item"><div class="map-legend-dot"></div> University Location</div>
+        <div class="map-legend-item"><div class="map-legend-dot" style="background:var(--coral)"></div> Full Scholarship Available</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===========================
+// DATA
+// ===========================
+const UNIVERSITIES = [
+  // USA
+  {id:1,name:"Massachusetts Institute of Technology",short:"MIT",country:"USA",city:"Cambridge, MA",flag:"🇺🇸",rank:1,ielts:7.5,gpa:3.9,acceptance:4,tuition:57986,scholarship:75,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/GW032_MIT_Dome_from_Parking_Garage.jpg/1280px-GW032_MIT_Dome_from_Parking_Garage.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/MIT_logo.svg/200px-MIT_logo.svg.png",tags:["STEM","Research","Full Aid"],programs:["CS","Engineering","Physics","Economics","Architecture"],deadline:{fall:"Jan 1",spring:"N/A"},visa:"F-1",workAllowed:"20h/week on-campus",
+   scholarships:[{name:"MIT Need-Based Aid",amount:"Full tuition + living",details:"MIT meets 100% of demonstrated financial need for all admitted students including international students.",requirements:["Admission offer","CSS Profile","Financial documents","Tax returns"]}],
+   rankings:{qs:1,times:5,arwu:4},livingCost:2200,accreditation:"NEASC",internships:true,employability:98},
+  {id:2,name:"Stanford University",short:"Stanford",country:"USA",city:"Stanford, CA",flag:"🇺🇸",rank:2,ielts:7.5,gpa:3.9,acceptance:4,tuition:62484,scholarship:70,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Stanford_Memorial_Court.jpg/1280px-Stanford_Memorial_Court.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Stanford_Cardinal_logo.svg/200px-Stanford_Cardinal_logo.svg.png",tags:["Business","Tech","Research"],programs:["CS","Business","Medicine","Law","Engineering"],deadline:{fall:"Jan 2",spring:"N/A"},visa:"F-1",workAllowed:"20h/week on-campus",
+   scholarships:[{name:"Stanford Knight-Hennessy",amount:"Full funding",details:"Covers tuition, room, board, and stipend for graduate students",requirements:["Outstanding leadership","Academic excellence","GPA 3.8+","IELTS 7.5+"]}],
+   rankings:{qs:5,times:3,arwu:2},livingCost:2500,accreditation:"WASC",internships:true,employability:97},
+  {id:3,name:"Harvard University",short:"Harvard",country:"USA",city:"Cambridge, MA",flag:"🇺🇸",rank:3,ielts:7.0,gpa:3.9,acceptance:4,tuition:57261,scholarship:72,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Harvard_University_aerial.jpg/1280px-Harvard_University_aerial.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Harvard_University_shield.png/200px-Harvard_University_shield.png",tags:["Law","Medicine","Business"],programs:["Law","Medicine","Business","CS","Government"],deadline:{fall:"Jan 1",spring:"N/A"},visa:"F-1",workAllowed:"20h/week on-campus",
+   scholarships:[{name:"Harvard Financial Aid",amount:"Full tuition + living",details:"Harvard is need-blind for all students. Families earning under $85k pay nothing.",requirements:["Admission","Financial documentation","CSS Profile"]}],
+   rankings:{qs:4,times:2,arwu:1},livingCost:2300,accreditation:"NEASC",internships:true,employability:97},
+  {id:4,name:"Princeton University",short:"Princeton",country:"USA",city:"Princeton, NJ",flag:"🇺🇸",rank:4,ielts:7.0,gpa:3.9,acceptance:4,tuition:57690,scholarship:65,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Nassau_Hall%2C_Princeton_University_-_Princeton%2C_NJ.jpg/1280px-Nassau_Hall%2C_Princeton_University_-_Princeton%2C_NJ.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Princeton_shield.svg/200px-Princeton_shield.svg.png",tags:["Liberal Arts","Research","STEM"],programs:["Mathematics","CS","Economics","Engineering","Public Policy"],deadline:{fall:"Jan 1",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Princeton Financial Aid",amount:"Full need-based",details:"No-loan policy. Princeton provides grants, not loans.",requirements:["Admission","Financial need","CSS Profile"]}],
+   rankings:{qs:17,times:7,arwu:8},livingCost:2000,accreditation:"MSCHE",internships:true,employability:96},
+  {id:5,name:"Yale University",short:"Yale",country:"USA",city:"New Haven, CT",flag:"🇺🇸",rank:5,ielts:7.0,gpa:3.9,acceptance:5,tuition:64700,scholarship:64,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Yale_University_Old_Campus.jpg/1280px-Yale_University_Old_Campus.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Yale_coat_of_arms.svg/200px-Yale_coat_of_arms.svg.png",tags:["Law","Drama","Research"],programs:["Law","Medicine","Arts","CS","International Studies"],deadline:{fall:"Jan 1",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Yale Need-Based Aid",amount:"Full financial need",details:"Yale meets 100% of demonstrated financial need for all students",requirements:["Admission","Financial documentation"]}],
+   rankings:{qs:16,times:11,arwu:11},livingCost:2100,accreditation:"NEASC",internships:true,employability:96},
+  {id:6,name:"University of California, Berkeley",short:"UC Berkeley",country:"USA",city:"Berkeley, CA",flag:"🇺🇸",rank:6,ielts:6.5,gpa:3.7,acceptance:15,tuition:44066,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sather_Gate_UC_Berkeley.jpg/1280px-Sather_Gate_UC_Berkeley.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Seal_of_University_of_California%2C_Berkeley.svg/200px-Seal_of_University_of_California%2C_Berkeley.svg.png",tags:["Public","STEM","Research"],programs:["CS","Engineering","Business","Law","Environmental Science"],deadline:{fall:"Nov 30",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Regents & Chancellor's Scholarship",amount:"$5,000-$15,000/year",details:"Merit-based award for exceptional international students",requirements:["Top 5% GPA","Strong extracurriculars","Essay"]}],
+   rankings:{qs:10,times:8,arwu:5},livingCost:2400,accreditation:"WASC",internships:true,employability:94},
+  {id:7,name:"Columbia University",short:"Columbia",country:"USA",city:"New York, NY",flag:"🇺🇸",rank:7,ielts:7.0,gpa:3.8,acceptance:6,tuition:67047,scholarship:61,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Columbia_University_Butler_Library.jpg/1280px-Columbia_University_Butler_Library.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Columbia_Lions_Logo.svg/200px-Columbia_Lions_Logo.svg.png",tags:["NYC","Journalism","Law"],programs:["Business","Law","Journalism","CS","International Affairs"],deadline:{fall:"Jan 1",spring:"Nov 1"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Columbia Financial Aid",amount:"Meets 100% need",details:"Need-blind admissions for all domestic students",requirements:["Admission","CSS Profile","Financial docs"]}],
+   rankings:{qs:22,times:10,arwu:13},livingCost:2800,accreditation:"MSCHE",internships:true,employability:95},
+  {id:8,name:"Carnegie Mellon University",short:"CMU",country:"USA",city:"Pittsburgh, PA",flag:"🇺🇸",rank:8,ielts:7.0,gpa:3.8,acceptance:14,tuition:59864,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/CMU_Scaife_Hall_from_the_Cut.jpg/1280px-CMU_Scaife_Hall_from_the_Cut.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Carnegie_Mellon_University_seal.svg/200px-Carnegie_Mellon_University_seal.svg.png",tags:["CS","Robotics","Drama"],programs:["CS","Robotics","AI","Business","Architecture"],deadline:{fall:"Jan 1",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"CMU Presidential Fellowship",amount:"Full tuition + $30k stipend",details:"For exceptional PhD applicants in STEM fields",requirements:["PhD admission","Research proposal","Letters of recommendation"]}],
+   rankings:{qs:52,times:28,arwu:22},livingCost:1600,accreditation:"MSCHE",internships:true,employability:94},
+
+  // UK
+  {id:9,name:"University of Oxford",short:"Oxford",country:"UK",city:"Oxford, England",flag:"🇬🇧",rank:9,ielts:7.5,gpa:3.8,acceptance:17,tuition:37510,scholarship:65,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/1280px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Oxford-University-Circlet.svg/200px-Oxford-University-Circlet.svg.png",tags:["Humanities","Research","Prestige"],programs:["PPE","Medicine","Law","CS","History"],deadline:{fall:"Oct 15 (UCAS)",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"Rhodes Scholarship",amount:"Full tuition + living + travel",details:"Most prestigious scholarship for international students. Covers all costs at Oxford.",requirements:["Outstanding academic record","Leadership","Community service","Age 18-24"]},{name:"Clarendon Fund",amount:"Full tuition + living",details:"Covers all course fees and provides a living allowance",requirements:["Admission to Oxford","Academic excellence","Research potential"]}],
+   rankings:{qs:3,times:1,arwu:7},livingCost:1800,accreditation:"QAA",internships:true,employability:97},
+  {id:10,name:"University of Cambridge",short:"Cambridge",country:"UK",city:"Cambridge, England",flag:"🇬🇧",rank:10,ielts:7.5,gpa:3.8,acceptance:21,tuition:35759,scholarship:63,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/King%27s_College_Chapel_from_the_Backs.jpg/1280px-King%27s_College_Chapel_from_the_Backs.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Coat_of_Arms_of_the_University_of_Cambridge.svg/200px-Coat_of_Arms_of_the_University_of_Cambridge.svg.png",tags:["Science","Law","Research"],programs:["Natural Sciences","Engineering","Mathematics","Law","CS"],deadline:{fall:"Oct 15 (UCAS)",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"Gates Cambridge Scholarship",amount:"Full tuition + living £18,744/year",details:"For outstanding international students. One of the most competitive scholarships.",requirements:["Outstanding academics","Leadership capacity","Research fit","Statement of purpose"]}],
+   rankings:{qs:2,times:2,arwu:3},livingCost:1900,accreditation:"QAA",internships:true,employability:97},
+  {id:11,name:"Imperial College London",short:"Imperial",country:"UK",city:"London, England",flag:"🇬🇧",rank:11,ielts:7.0,gpa:3.7,acceptance:14,tuition:36100,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Imperial_College_London_Main_entrance.jpg/1280px-Imperial_College_London_Main_entrance.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Imperial_College_crest.svg/200px-Imperial_College_crest.svg.png",tags:["Engineering","Science","Medicine"],programs:["Engineering","CS","Medicine","Business","Physics"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"President's Scholarship",amount:"Full tuition",details:"For top international applicants to Imperial's undergraduate programs",requirements:["AAA A-levels or equivalent","Academic excellence","Application essay"]}],
+   rankings:{qs:8,times:9,arwu:26},livingCost:2200,accreditation:"QAA",internships:true,employability:95},
+  {id:12,name:"UCL (University College London)",short:"UCL",country:"UK",city:"London, England",flag:"🇬🇧",rank:12,ielts:7.0,gpa:3.6,acceptance:62,tuition:29700,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/UCL_Main_Library.jpg/1280px-UCL_Main_Library.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/UCL_coat_of_arms.svg/200px-UCL_coat_of_arms.svg.png",tags:["London","Research","Diversity"],programs:["Architecture","Medicine","Law","CS","Psychology"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"UCL Global Engagement Fund",amount:"£3,000-£10,000",details:"For international students from developing countries",requirements:["Admission offer","Financial need","Essay"]}],
+   rankings:{qs:9,times:22,arwu:16},livingCost:2200,accreditation:"QAA",internships:true,employability:93},
+  {id:13,name:"London School of Economics",short:"LSE",country:"UK",city:"London, England",flag:"🇬🇧",rank:13,ielts:7.5,gpa:3.7,acceptance:18,tuition:22430,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/LSE_Library.jpg/1280px-LSE_Library.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/LSE_Logo.svg/200px-LSE_Logo.svg.png",tags:["Economics","Politics","Social Science"],programs:["Economics","Law","Political Science","Sociology","Finance"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"LSE Graduate Support Scheme",amount:"£5,000-£15,000",details:"Merit and need-based for graduate students",requirements:["Graduate admission","Academic merit","Financial need"]}],
+   rankings:{qs:45,times:27,arwu:30},livingCost:2300,accreditation:"QAA",internships:true,employability:94},
+
+  // GERMANY
+  {id:14,name:"Technical University of Munich",short:"TU Munich",country:"Germany",city:"Munich, Bavaria",flag:"🇩🇪",rank:14,ielts:6.5,gpa:3.4,acceptance:30,tuition:300,scholarship:60,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/TU_Muenchen_-_Stammgelaende_Luftaufnahme_-_Oktober_2012.jpg/1280px-TU_Muenchen_-_Stammgelaende_Luftaufnahme_-_Oktober_2012.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TU_M%C3%BCnchen_Logo.svg/200px-TU_M%C3%BCnchen_Logo.svg.png",tags:["Free Tuition","Engineering","Research"],programs:["Engineering","CS","Physics","Business","Architecture"],deadline:{fall:"Jan 15 / Apr 15",spring:"N/A"},visa:"Student Visa",workAllowed:"120 full days/year",
+   scholarships:[{name:"DAAD Scholarship",amount:"€934/month + tuition waiver",details:"German Academic Exchange Service. One of the most prestigious German scholarships for international students.",requirements:["Academic excellence (top 10%)","IELTS 6.5+","Research proposal","Motivation letter"]}],
+   rankings:{qs:37,times:38,arwu:58},livingCost:900,accreditation:"EQAR",internships:true,employability:92},
+  {id:15,name:"LMU Munich (Ludwig Maximilian University)",short:"LMU Munich",country:"Germany",city:"Munich, Bavaria",flag:"🇩🇪",rank:15,ielts:6.5,gpa:3.3,acceptance:35,tuition:0,scholarship:55,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/LMU_Munich_University_Main_Building.jpg/1280px-LMU_Munich_University_Main_Building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/LMU_M%C3%BCnchen_Logo.svg/200px-LMU_M%C3%BCnchen_Logo.svg.png",tags:["Free Tuition","Medicine","Research"],programs:["Medicine","Law","Philosophy","CS","Economics"],deadline:{fall:"May 31",spring:"N/A"},visa:"Student Visa",workAllowed:"120 full days/year",
+   scholarships:[{name:"Deutschlandstipendium",amount:"€300/month",details:"Half funded by federal government, half by companies. For high-achieving students.",requirements:["GPA top 30%","Motivation letter","Social engagement"]}],
+   rankings:{qs:59,times:32,arwu:52},livingCost:950,accreditation:"EQAR",internships:true,employability:90},
+  {id:16,name:"Humboldt-Universität zu Berlin",short:"HU Berlin",country:"Germany",city:"Berlin",flag:"🇩🇪",rank:16,ielts:6.5,gpa:3.2,acceptance:40,tuition:300,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Berlin_Humboldt_University_main_building.jpg/1280px-Berlin_Humboldt_University_main_building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Humboldt-Universit%C3%A4t_zu_Berlin_logo.svg/200px-Humboldt-Universit%C3%A4t_zu_Berlin_logo.svg.png",tags:["Free Tuition","Humanities","Social Science"],programs:["Philosophy","History","Social Science","Law","Natural Sciences"],deadline:{fall:"Jul 1",spring:"Jan 15"},visa:"Student Visa",workAllowed:"120 full days/year",
+   scholarships:[{name:"DAAD STIBET",amount:"€500-€700/month",details:"For outstanding final-year students and PhD candidates",requirements:["Top grades","German language or English B2+","Research plan"]}],
+   rankings:{qs:120,times:80,arwu:95},livingCost:800,accreditation:"EQAR",internships:true,employability:88},
+  {id:17,name:"Freie Universität Berlin",short:"FU Berlin",country:"Germany",city:"Berlin",flag:"🇩🇪",rank:17,ielts:6.5,gpa:3.2,acceptance:40,tuition:300,scholarship:48,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Freie_Universitaet_Berlin_campus.jpg/1280px-Freie_Universitaet_Berlin_campus.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/FU-Berlin-Logo.svg/200px-FU-Berlin-Logo.svg.png",tags:["Free Tuition","Social Science","International"],programs:["Political Science","History","CS","Biology","International Relations"],deadline:{fall:"May 1 / Jul 15",spring:"Nov 15"},visa:"Student Visa",workAllowed:"120 full days/year",
+   scholarships:[{name:"Dahlem Research School Fellowship",amount:"€1,200/month for PhD",details:"For doctoral candidates in all disciplines",requirements:["PhD admission","Research proposal","Academic excellence"]}],
+   rankings:{qs:98,times:76,arwu:101},livingCost:800,accreditation:"EQAR",internships:true,employability:87},
+  {id:18,name:"Heidelberg University",short:"Heidelberg",country:"Germany",city:"Heidelberg",flag:"🇩🇪",rank:18,ielts:6.5,gpa:3.3,acceptance:38,tuition:1500,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Heidelberg_Old_University.jpg/1280px-Heidelberg_Old_University.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Heidelberg_University_logo.svg/200px-Heidelberg_University_logo.svg.png",tags:["Medicine","Life Sciences","Oldest German Uni"],programs:["Medicine","Law","Physics","Psychology","Theology"],deadline:{fall:"Jul 15",spring:"Jan 15"},visa:"Student Visa",workAllowed:"120 full days/year",
+   scholarships:[{name:"DAAD Research Scholarship",amount:"€850-€1,200/month",details:"For graduate and PhD international students",requirements:["IELTS 6.0+","Research proposal","Academic excellence"]}],
+   rankings:{qs:65,times:55,arwu:63},livingCost:900,accreditation:"EQAR",internships:true,employability:90},
+
+  // SWITZERLAND
+  {id:19,name:"ETH Zurich",short:"ETH Zurich",country:"Switzerland",city:"Zurich",flag:"🇨🇭",rank:19,ielts:7.0,gpa:3.7,acceptance:27,tuition:1460,scholarship:60,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/ETH_Zurich_main_building_entrance.jpg/1280px-ETH_Zurich_main_building_entrance.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Logo_ETH_Z%C3%BCrich_2.svg/200px-Logo_ETH_Z%C3%BCrich_2.svg.png",tags:["Engineering","STEM","Research"],programs:["Physics","CS","Engineering","Architecture","Mathematics"],deadline:{fall:"Dec 15",spring:"N/A"},visa:"Swiss Student Permit",workAllowed:"15h/week",
+   scholarships:[{name:"ETH Excellence Scholarship",amount:"CHF 12,000 + tuition waiver",details:"For outstanding Master's students. Very competitive.",requirements:["Top 10% GPA","Research excellence","Faculty nomination"]}],
+   rankings:{qs:7,times:11,arwu:19},livingCost:2000,accreditation:"Swiss Accreditation",internships:true,employability:95},
+  {id:20,name:"EPFL (École Polytechnique Fédérale de Lausanne)",short:"EPFL",country:"Switzerland",city:"Lausanne",flag:"🇨🇭",rank:20,ielts:7.0,gpa:3.6,acceptance:30,tuition:730,scholarship:58,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/EPFL_campus.jpg/1280px-EPFL_campus.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Logo_EPFL.svg/200px-Logo_EPFL.svg.png",tags:["Engineering","Innovation","Research"],programs:["CS","Engineering","Life Sciences","Architecture","Physics"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Swiss Student Permit",workAllowed:"15h/week",
+   scholarships:[{name:"EPFL Excellence Fellowship",amount:"CHF 10,000 + fee waiver",details:"For top Master's applicants in STEM disciplines",requirements:["GPA equivalent top 10%","IELTS 7.0+","Research background"]}],
+   rankings:{qs:26,times:14,arwu:74},livingCost:1800,accreditation:"Swiss Accreditation",internships:true,employability:93},
+
+  // CANADA
+  {id:21,name:"University of Toronto",short:"U of T",country:"Canada",city:"Toronto, Ontario",flag:"🇨🇦",rank:21,ielts:6.5,gpa:3.5,acceptance:43,tuition:43000,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/University_of_Toronto%2C_University_College.jpg/1280px-University_of_Toronto%2C_University_College.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Utoronto_coa.svg/200px-Utoronto_coa.svg.png",tags:["Research","Diversity","Co-op"],programs:["CS","Engineering","Medicine","Law","Business"],deadline:{fall:"Jan 13",spring:"N/A"},visa:"Study Permit",workAllowed:"20h/week off-campus",
+   scholarships:[{name:"Lester B. Pearson Scholarship",amount:"Full tuition + living 4 years",details:"For exceptional international students. Fully funded.",requirements:["Nomination from school","Academic excellence","Leadership","Community involvement"]}],
+   rankings:{qs:21,times:18,arwu:23},livingCost:1400,accreditation:"OUAC",internships:true,employability:93},
+  {id:22,name:"University of British Columbia",short:"UBC",country:"Canada",city:"Vancouver, BC",flag:"🇨🇦",rank:22,ielts:6.5,gpa:3.5,acceptance:53,tuition:38000,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/UBC_Vancouver_aerial_view.jpg/1280px-UBC_Vancouver_aerial_view.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/UBC_coat_of_arms.svg/200px-UBC_coat_of_arms.svg.png",tags:["Research","Sustainability","Co-op"],programs:["CS","Business","Engineering","Forestry","Arts"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Study Permit",workAllowed:"20h/week off-campus",
+   scholarships:[{name:"International Leader of Tomorrow",amount:"Full tuition + living",details:"For exceptional international students with financial need",requirements:["Academic excellence","Financial need","Leadership"]}],
+   rankings:{qs:34,times:37,arwu:40},livingCost:1600,accreditation:"BCCAT",internships:true,employability:91},
+  {id:23,name:"McGill University",short:"McGill",country:"Canada",city:"Montréal, Québec",flag:"🇨🇦",rank:23,ielts:6.5,gpa:3.5,acceptance:46,tuition:23000,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/McGill_College_Avenue_Montreal_QC_2019.jpg/1280px-McGill_College_Avenue_Montreal_QC_2019.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/McGill_University_CoA.svg/200px-McGill_University_CoA.svg.png",tags:["Bilingual","Medicine","Research"],programs:["Medicine","Law","Engineering","Music","Business"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Study Permit",workAllowed:"20h/week off-campus",
+   scholarships:[{name:"McGill Excellence Award",amount:"$3,000-$12,000",details:"Merit-based award for international undergraduate students",requirements:["Academic excellence","IELTS 6.5+","Application essay"]}],
+   rankings:{qs:46,times:46,arwu:70},livingCost:1200,accreditation:"AUCC",internships:true,employability:90},
+
+  // AUSTRALIA
+  {id:24,name:"University of Melbourne",short:"U Melbourne",country:"Australia",city:"Melbourne, VIC",flag:"🇦🇺",rank:24,ielts:6.5,gpa:3.5,acceptance:70,tuition:40000,scholarship:60,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/University_of_Melbourne_Quad.jpg/1280px-University_of_Melbourne_Quad.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/University_of_Melbourne_coat_of_arms.svg/200px-University_of_Melbourne_coat_of_arms.svg.png",tags:["Research","Medicine","Arts"],programs:["Medicine","Law","Engineering","Architecture","Music"],deadline:{fall:"Oct 31 (Feb intake)",spring:"Jun 30"},visa:"Student Visa (subclass 500)",workAllowed:"48h/fortnight",
+   scholarships:[{name:"Melbourne Graduate Research Scholarship",amount:"Full tuition + AUD $28,854/year",details:"For international PhD and research Master's students",requirements:["Research proposal","Academic excellence","Supervisor agreement"]}],
+   rankings:{qs:33,times:33,arwu:35},livingCost:1500,accreditation:"TEQSA",internships:true,employability:92},
+  {id:25,name:"University of Sydney",short:"USyd",country:"Australia",city:"Sydney, NSW",flag:"🇦🇺",rank:25,ielts:6.5,gpa:3.4,acceptance:70,tuition:42000,scholarship:58,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Quadrangle_-_University_of_Sydney_-_Aug_2008.jpg/1280px-Quadrangle_-_University_of_Sydney_-_Aug_2008.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/University_of_Sydney_coat_of_arms_2022.svg/200px-University_of_Sydney_coat_of_arms_2022.svg.png",tags:["Research","Business","Health"],programs:["Medicine","Law","Business","Engineering","Education"],deadline:{fall:"Sep 30 (Feb)",spring:"Apr 30"},visa:"Student Visa (subclass 500)",workAllowed:"48h/fortnight",
+   scholarships:[{name:"Sydney Scholars Awards",amount:"AUD $40,000 total",details:"For high-achieving international undergraduate students",requirements:["Academic excellence","IELTS 6.5+","Personal statement"]}],
+   rankings:{qs:18,times:61,arwu:75},livingCost:1700,accreditation:"TEQSA",internships:true,employability:91},
+
+  // NETHERLANDS
+  {id:26,name:"Delft University of Technology",short:"TU Delft",country:"Netherlands",city:"Delft",flag:"🇳🇱",rank:26,ielts:6.5,gpa:3.4,acceptance:42,tuition:18750,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Aula_TU_Delft.jpg/1280px-Aula_TU_Delft.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Delft_University_of_Technology_logo.svg/200px-Delft_University_of_Technology_logo.svg.png",tags:["Engineering","Architecture","Water Management"],programs:["Architecture","CS","Aerospace","Civil Engineering","Electrical Engineering"],deadline:{fall:"Apr 1",spring:"N/A"},visa:"MVV + Residence Permit",workAllowed:"16h/week",
+   scholarships:[{name:"Holland Scholarship",amount:"€5,000",details:"For non-EEA students. One-time payment.",requirements:["Admission offer","GPA 3.2+","Essay"]}],
+   rankings:{qs:57,times:56,arwu:90},livingCost:1100,accreditation:"NVAO",internships:true,employability:91},
+  {id:27,name:"University of Amsterdam",short:"UvA",country:"Netherlands",city:"Amsterdam",flag:"🇳🇱",rank:27,ielts:6.5,gpa:3.3,acceptance:35,tuition:15000,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Maagdenhuis_Amsterdam.jpg/1280px-Maagdenhuis_Amsterdam.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/University_of_Amsterdam_logo.svg/200px-University_of_Amsterdam_logo.svg.png",tags:["Social Science","Business","Media"],programs:["Business","Law","Social Science","Media Studies","Economics"],deadline:{fall:"Apr 1",spring:"N/A"},visa:"MVV + Residence Permit",workAllowed:"16h/week",
+   scholarships:[{name:"Holland Scholarship",amount:"€5,000",details:"For non-EEA students applying to Dutch universities",requirements:["Admission offer","Non-EEA nationality","GPA requirements"]}],
+   rankings:{qs:55,times:66,arwu:62},livingCost:1200,accreditation:"NVAO",internships:true,employability:90},
+  {id:28,name:"Erasmus University Rotterdam",short:"Erasmus",country:"Netherlands",city:"Rotterdam",flag:"🇳🇱",rank:28,ielts:6.5,gpa:3.2,acceptance:45,tuition:14500,scholarship:48,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Erasmus_University_Rotterdam_Burgermeesterpand.jpg/1280px-Erasmus_University_Rotterdam_Burgermeesterpand.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Erasmus_University_Rotterdam.svg/200px-Erasmus_University_Rotterdam.svg.png",tags:["Business","Economics","Health"],programs:["Economics","Law","Medicine","Business","Social Science"],deadline:{fall:"May 1",spring:"N/A"},visa:"MVV + Residence Permit",workAllowed:"16h/week",
+   scholarships:[{name:"Erasmus Excellence Scholarship",amount:"€30,000",details:"For exceptional international Master's students",requirements:["Top 10% GPA","IELTS 7.0+","Motivation letter"]}],
+   rankings:{qs:165,times:131,arwu:201},livingCost:1200,accreditation:"NVAO",internships:true,employability:89},
+
+  // SINGAPORE
+  {id:29,name:"National University of Singapore",short:"NUS",country:"Singapore",city:"Singapore",flag:"🇸🇬",rank:29,ielts:6.5,gpa:3.6,acceptance:25,tuition:24000,scholarship:65,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/NUS_University_Cultural_Centre_%28UCC%29.jpg/1280px-NUS_University_Cultural_Centre_%28UCC%29.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/NUS_coat_of_arms.svg/200px-NUS_coat_of_arms.svg.png",tags:["Asia Top","Business","STEM"],programs:["CS","Business","Law","Medicine","Engineering"],deadline:{fall:"Feb 20",spring:"N/A"},visa:"Student Pass",workAllowed:"16h/week",
+   scholarships:[{name:"NUS Global Merit Scholarship",amount:"Full tuition + SGD 6,000/year",details:"For top international undergraduates. Highly competitive.",requirements:["Academic excellence","IELTS 6.5+","Extracurriculars","Personal statement"]}],
+   rankings:{qs:8,times:19,arwu:73},livingCost:1400,accreditation:"MOE Singapore",internships:true,employability:94},
+
+  // FRANCE
+  {id:30,name:"Sciences Po Paris",short:"Sciences Po",country:"France",city:"Paris",flag:"🇫🇷",rank:30,ielts:7.0,gpa:3.5,acceptance:20,tuition:14440,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Sciences_Po_Paris_entree.jpg/1280px-Sciences_Po_Paris_entree.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Sciences_Po_logo.svg/200px-Sciences_Po_logo.svg.png",tags:["Politics","International Relations","Social Science"],programs:["Political Science","International Relations","Law","Economics","Sociology"],deadline:{fall:"Mar 1",spring:"N/A"},visa:"Long-stay Student Visa",workAllowed:"964h/year",
+   scholarships:[{name:"Émile Boutmy Scholarship",amount:"€7,500-€13,190/year",details:"Named after Sciences Po founder. For outstanding non-EU students",requirements:["Non-EU nationality","Academic excellence","Financial need (some tracks)"]}],
+   rankings:{qs:250,times:150,arwu:"N/A"},livingCost:1200,accreditation:"HCERES",internships:true,employability:91},
+  {id:31,name:"Université Paris-Sorbonne",short:"Sorbonne",country:"France",city:"Paris",flag:"🇫🇷",rank:31,ielts:6.5,gpa:3.2,acceptance:55,tuition:3770,scholarship:48,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Sorbonne_bu.jpg/1280px-Sorbonne_bu.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Logo_Sorbonne_Universit%C3%A9.svg/200px-Logo_Sorbonne_Universit%C3%A9.svg.png",tags:["Humanities","Arts","Low Tuition"],programs:["Literature","Philosophy","History","Art History","Languages"],deadline:{fall:"Apr 30",spring:"N/A"},visa:"Long-stay Student Visa",workAllowed:"964h/year",
+   scholarships:[{name:"Eiffel Excellence Scholarship",amount:"€1,181/month + benefits",details:"French government scholarship. Covers living + health insurance + cultural activities.",requirements:["Under 30 (Master) / Under 35 (PhD)","Nomination by home university","Academic excellence"]}],
+   rankings:{qs:83,times:251,arwu:39},livingCost:1200,accreditation:"HCERES",internships:true,employability:85},
+
+  // SWEDEN
+  {id:32,name:"KTH Royal Institute of Technology",short:"KTH",country:"Sweden",city:"Stockholm",flag:"🇸🇪",rank:32,ielts:6.5,gpa:3.3,acceptance:32,tuition:16000,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/KTH_CSC_-_geograph.org.uk_-_1186786.jpg/1280px-KTH_CSC_-_geograph.org.uk_-_1186786.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/KTH_logo.svg/200px-KTH_logo.svg.png",tags:["Engineering","Sustainability","Innovation"],programs:["CS","Engineering","Architecture","Physics","Biotechnology"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Swedish Residence Permit",workAllowed:"Unlimited",
+   scholarships:[{name:"KTH Scholarship",amount:"Full tuition",details:"For outstanding non-EU/EEA students in first year",requirements:["Non-EU nationality","Academic excellence","IELTS 6.5+"]}],
+   rankings:{qs:97,times:98,arwu:201},livingCost:1100,accreditation:"UKÄ",internships:true,employability:90},
+  {id:33,name:"Uppsala University",short:"Uppsala",country:"Sweden",city:"Uppsala",flag:"🇸🇪",rank:33,ielts:6.5,gpa:3.3,acceptance:35,tuition:14000,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/UppsalaUniversity_Universitetshuset.jpg/1280px-UppsalaUniversity_Universitetshuset.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Uppsala_University_seal.svg/200px-Uppsala_University_seal.svg.png",tags:["Medicine","Science","History"],programs:["Medicine","Law","Social Science","Natural Science","Theology"],deadline:{fall:"Jan 16",spring:"N/A"},visa:"Swedish Residence Permit",workAllowed:"Unlimited",
+   scholarships:[{name:"Uppsala University Global Scholarship",amount:"Full tuition",details:"For non-EU students in Master's programmes",requirements:["Non-EU nationality","Academic merit","IELTS 6.5+"]}],
+   rankings:{qs:107,times:105,arwu:76},livingCost:1000,accreditation:"UKÄ",internships:true,employability:88},
+
+  // JAPAN
+  {id:34,name:"University of Tokyo",short:"UTokyo",country:"Japan",city:"Tokyo",flag:"🇯🇵",rank:34,ielts:6.5,gpa:3.5,acceptance:35,tuition:5360,scholarship:68,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/University_of_Tokyo_Yasuda_Auditorium_2009.jpg/1280px-University_of_Tokyo_Yasuda_Auditorium_2009.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/UTokyo_emblem.svg/200px-UTokyo_emblem.svg.png",tags:["Asia Top","Research","Low Tuition"],programs:["Engineering","Medicine","Law","Economics","Science"],deadline:{fall:"Dec (varies by program)",spring:"N/A"},visa:"Student Visa",workAllowed:"28h/week",
+   scholarships:[{name:"MEXT Scholarship",amount:"Full tuition + ¥143,000/month",details:"Japanese Government scholarship. Covers everything including travel.",requirements:["Apply via Japanese embassy","Academic excellence","Health certificate","Age limit varies"]}],
+   rankings:{qs:28,times:29,arwu:24},livingCost:1200,accreditation:"NIAD-QE",internships:true,employability:92},
+
+  // CHINA
+  {id:35,name:"Peking University",short:"PKU",country:"China",city:"Beijing",flag:"🇨🇳",rank:35,ielts:6.5,gpa:3.5,acceptance:22,tuition:4800,scholarship:70,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/WeiyMing_lake.JPG/1280px-WeiyMing_lake.JPG",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Peking_University_seal.svg/200px-Peking_University_seal.svg.png",tags:["Asia Top","Research","Cultural"],programs:["Law","Economics","CS","Medicine","International Studies"],deadline:{fall:"Mar 31",spring:"N/A"},visa:"X1/X2 Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"Chinese Government Scholarship (CSC)",amount:"Full tuition + ¥3,500/month + accommodation",details:"Full scholarship from Chinese Scholarship Council for international students",requirements:["Under 35","Academic excellence","Physical exam","IELTS or Chinese proficiency test"]}],
+   rankings:{qs:17,times:12,arwu:22},livingCost:600,accreditation:"MOE China",internships:true,employability:88},
+  {id:36,name:"Tsinghua University",short:"Tsinghua",country:"China",city:"Beijing",flag:"🇨🇳",rank:36,ielts:6.0,gpa:3.5,acceptance:20,tuition:4800,scholarship:72,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Tsinghua_University_2nd_Main_Building.jpg/1280px-Tsinghua_University_2nd_Main_Building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Tsinghua_University_Logo.svg/200px-Tsinghua_University_Logo.svg.png",tags:["Engineering","Science","Asia Top"],programs:["Engineering","CS","Architecture","Economics","Environmental Science"],deadline:{fall:"Mar 31",spring:"N/A"},visa:"X1/X2 Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"CSC & Tsinghua Scholarship",amount:"Full tuition + RMB 3,500/month",details:"Combined Chinese Government and Tsinghua University scholarship",requirements:["Under 35","Academic excellence","Two recommendation letters","Research proposal"]}],
+   rankings:{qs:25,times:16,arwu:28},livingCost:600,accreditation:"MOE China",internships:true,employability:89},
+
+  // More universities...
+  {id:37,name:"University of Edinburgh",short:"Edinburgh",country:"UK",city:"Edinburgh, Scotland",flag:"🇬🇧",rank:37,ielts:6.5,gpa:3.5,acceptance:43,tuition:26000,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Old_College%2C_University_of_Edinburgh.jpg/1280px-Old_College%2C_University_of_Edinburgh.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/University_of_Edinburgh_ceremonial_coat_of_arms.svg/200px-University_of_Edinburgh_ceremonial_coat_of_arms.svg.png",tags:["Research","Medicine","Humanities"],programs:["Medicine","Law","CS","Social Science","Humanities"],deadline:{fall:"Mar 31",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"Edinburgh Global Scholarship",amount:"£5,000/year",details:"For international undergraduate students with high academic merit",requirements:["Academic excellence","Admission offer","Online application"]}],
+   rankings:{qs:27,times:32,arwu:43},livingCost:1400,accreditation:"QAA",internships:true,employability:91},
+  {id:38,name:"King's College London",short:"KCL",country:"UK",city:"London, England",flag:"🇬🇧",rank:38,ielts:7.0,gpa:3.5,acceptance:25,tuition:28500,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/KCL_Strand_Building.jpg/1280px-KCL_Strand_Building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/King%27s_College_London_coat_of_arms.svg/200px-King%27s_College_London_coat_of_arms.svg.png",tags:["London","Medicine","Humanities"],programs:["Medicine","Law","Dentistry","CS","Business"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"KCL International Scholarship",amount:"£5,000-£10,000",details:"Merit-based scholarships for international students",requirements:["Admission offer","Academic excellence"]}],
+   rankings:{qs:40,times:35,arwu:54},livingCost:2200,accreditation:"QAA",internships:true,employability:92},
+  {id:39,name:"University of Manchester",short:"Manchester",country:"UK",city:"Manchester, England",flag:"🇬🇧",rank:39,ielts:6.5,gpa:3.4,acceptance:55,tuition:25000,scholarship:48,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Manchester_University_Old_Quadrangle.jpg/1280px-Manchester_University_Old_Quadrangle.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Manchester_coat_of_arms.svg/200px-Manchester_coat_of_arms.svg.png",tags:["Business","Engineering","Research"],programs:["Business","Engineering","Medicine","CS","Life Science"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"President's Doctoral Scholar Award",amount:"£16,000/year + tuition",details:"For exceptional PhD applicants",requirements:["PhD application","Research potential","Academic excellence"]}],
+   rankings:{qs:32,times:58,arwu:38},livingCost:1200,accreditation:"QAA",internships:true,employability:90},
+  {id:40,name:"Duke University",short:"Duke",country:"USA",city:"Durham, NC",flag:"🇺🇸",rank:40,ielts:7.0,gpa:3.8,acceptance:7,tuition:61588,scholarship:60,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/DukeChapel.jpg/1280px-DukeChapel.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Duke_Athletics_logo.svg/200px-Duke_Athletics_logo.svg.png",tags:["Research","Medicine","Basketball"],programs:["Medicine","Law","Business","Engineering","Public Policy"],deadline:{fall:"Jan 4",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Duke Full Need-Based Aid",amount:"Meets 100% need",details:"Duke meets full demonstrated financial need for all admitted students",requirements:["Admission","CSS Profile","Financial documentation"]}],
+   rankings:{qs:66,times:20,arwu:31},livingCost:1700,accreditation:"SACSCOC",internships:true,employability:94},
+  {id:41,name:"University of Michigan",short:"U Michigan",country:"USA",city:"Ann Arbor, MI",flag:"🇺🇸",rank:41,ielts:7.0,gpa:3.8,acceptance:20,tuition:52266,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Umich_diag.JPG/1280px-Umich_diag.JPG",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Uofm_seal.png/200px-Uofm_seal.png",tags:["Public Ivy","Research","Sports"],programs:["Business","Engineering","Law","Medicine","Social Science"],deadline:{fall:"Feb 1",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Michigan Renewable Award",amount:"$5,000-$25,000",details:"For international undergraduate students",requirements:["Academic excellence","Application essay","IELTS 7.0+"]}],
+   rankings:{qs:23,times:23,arwu:21},livingCost:1400,accreditation:"HLC",internships:true,employability:93},
+  {id:42,name:"New York University",short:"NYU",country:"USA",city:"New York, NY",flag:"🇺🇸",rank:42,ielts:7.0,gpa:3.7,acceptance:21,tuition:58168,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/NYU_Bobst_Library.jpg/1280px-NYU_Bobst_Library.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/NYU_Logo.svg/200px-NYU_Logo.svg.png",tags:["NYC","Arts","Business"],programs:["Business","Law","Arts","Media","CS"],deadline:{fall:"Jan 1",spring:"Nov 1"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"NYU Presidential Scholarship",amount:"$25,000/year",details:"For top applicants with outstanding academic records",requirements:["Academic excellence","Application","IELTS 7.0+"]}],
+   rankings:{qs:38,times:26,arwu:33},livingCost:2600,accreditation:"MSCHE",internships:true,employability:91},
+  {id:43,name:"Johns Hopkins University",short:"JHU",country:"USA",city:"Baltimore, MD",flag:"🇺🇸",rank:43,ielts:7.0,gpa:3.8,acceptance:8,tuition:59695,scholarship:58,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Johns_Hopkins_University_campus.jpg/1280px-Johns_Hopkins_University_campus.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Seal_of_Johns_Hopkins_University.svg/200px-Seal_of_Johns_Hopkins_University.svg.png",tags:["Medicine","Research","Public Health"],programs:["Medicine","Public Health","Engineering","International Studies","CS"],deadline:{fall:"Jan 2",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"JHU Need-Based Aid",amount:"Meets 100% need",details:"Need-blind admissions, meets full demonstrated need for international students",requirements:["Admission","CSS Profile","Financial documentation"]}],
+   rankings:{qs:31,times:13,arwu:15},livingCost:1800,accreditation:"MSCHE",internships:true,employability:95},
+  {id:44,name:"University of Copenhagen",short:"KU",country:"Denmark",city:"Copenhagen",flag:"🇩🇰",rank:44,ielts:6.5,gpa:3.3,acceptance:42,tuition:17000,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/KU_building.jpg/1280px-KU_building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/University_of_Copenhagen_seal.svg/200px-University_of_Copenhagen_seal.svg.png",tags:["Scandinavia","Research","Life Sciences"],programs:["Medicine","Law","Science","Social Science","Humanities"],deadline:{fall:"Mar 15",spring:"N/A"},visa:"Danish Residence Permit",workAllowed:"20h/week",
+   scholarships:[{name:"KU Excellence Program",amount:"Full tuition waiver",details:"For outstanding non-EU Master's students",requirements:["Non-EU nationality","Academic excellence","IELTS 6.5+"]}],
+   rankings:{qs:97,times:92,arwu:64},livingCost:1400,accreditation:"Danish Accreditation",internships:true,employability:89},
+  {id:45,name:"University of Helsinki",short:"Helsinki",country:"Finland",city:"Helsinki",flag:"🇫🇮",rank:45,ielts:6.5,gpa:3.2,acceptance:50,tuition:13000,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/University_of_Helsinki_main_building.jpg/1280px-University_of_Helsinki_main_building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/University_of_Helsinki_seal.svg/200px-University_of_Helsinki_seal.svg.png",tags:["Nordic","Research","Sustainability"],programs:["Medicine","Law","Social Science","Theology","CS"],deadline:{fall:"Jan 31",spring:"N/A"},visa:"Finnish Residence Permit",workAllowed:"Unlimited",
+   scholarships:[{name:"UH Scholarship Programme",amount:"Full tuition waiver",details:"For non-EU/EEA students in all degree programs",requirements:["Non-EU nationality","Academic excellence","Admission offer"]}],
+   rankings:{qs:107,times:101,arwu:73},livingCost:1100,accreditation:"FINEEC",internships:true,employability:87},
+  {id:46,name:"University of Amsterdam",short:"UvA",country:"Netherlands",city:"Amsterdam",flag:"🇳🇱",rank:46,ielts:6.5,gpa:3.3,acceptance:35,tuition:15000,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Maagdenhuis_Amsterdam.jpg/1280px-Maagdenhuis_Amsterdam.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/University_of_Amsterdam_logo.svg/200px-University_of_Amsterdam_logo.svg.png",tags:["Liberal Arts","Business","Media"],programs:["Business","Law","Social Science","Media","Economics"],deadline:{fall:"Apr 1",spring:"N/A"},visa:"MVV Permit",workAllowed:"16h/week",
+   scholarships:[{name:"Holland Scholarship",amount:"€5,000",details:"Dutch government scholarship for non-EU students",requirements:["Non-EU","Admission","GPA 3.2+"]}],
+   rankings:{qs:55,times:66,arwu:62},livingCost:1200,accreditation:"NVAO",internships:true,employability:90},
+  {id:47,name:"Lund University",short:"Lund",country:"Sweden",city:"Lund",flag:"🇸🇪",rank:47,ielts:6.5,gpa:3.2,acceptance:42,tuition:14000,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Main_University_Building_Lund.jpg/1280px-Main_University_Building_Lund.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Lund_University_seal.svg/200px-Lund_University_seal.svg.png",tags:["Scandinavia","Design","Sustainability"],programs:["Engineering","Business","Medicine","Law","Arts"],deadline:{fall:"Jan 15",spring:"N/A"},visa:"Swedish Permit",workAllowed:"Unlimited",
+   scholarships:[{name:"Lund University Global Scholarship",amount:"Full tuition",details:"For non-EU/EEA students with excellent academic record",requirements:["Non-EU","Academic merit","Motivation letter"]}],
+   rankings:{qs:83,times:103,arwu:125},livingCost:1000,accreditation:"UKÄ",internships:true,employability:88},
+  {id:48,name:"Vanderbilt University",short:"Vanderbilt",country:"USA",city:"Nashville, TN",flag:"🇺🇸",rank:48,ielts:7.0,gpa:3.8,acceptance:9,tuition:60348,scholarship:58,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Vanderbilt_Main_Building.jpg/1280px-Vanderbilt_Main_Building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Vanderbilt_Commodores_logo.svg/200px-Vanderbilt_Commodores_logo.svg.png",tags:["Research","Medicine","Music"],programs:["Medicine","Engineering","Business","Education","Music"],deadline:{fall:"Jan 1",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Vanderbilt Need-Based Aid",amount:"Meets 100% need",details:"Vanderbilt meets full demonstrated need, no-loan policy",requirements:["Admission","CSS Profile","Financial docs"]}],
+   rankings:{qs:220,times:50,arwu:89},livingCost:1500,accreditation:"SACSCOC",internships:true,employability:93},
+  {id:49,name:"Georgia Institute of Technology",short:"Georgia Tech",country:"USA",city:"Atlanta, GA",flag:"🇺🇸",rank:49,ielts:7.0,gpa:3.7,acceptance:17,tuition:33794,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Georgia_Tech_campus_aerial_view.jpg/1280px-Georgia_Tech_campus_aerial_view.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Georgia_Tech_seal.svg/200px-Georgia_Tech_seal.svg.png",tags:["STEM","Engineering","Co-op"],programs:["CS","Aerospace","Industrial Engineering","Architecture","Chemistry"],deadline:{fall:"Jan 5",spring:"N/A"},visa:"F-1",workAllowed:"20h/week",
+   scholarships:[{name:"Georgia Tech International Excellence Award",amount:"$5,000-$20,000",details:"Merit-based for international students in STEM",requirements:["GPA 3.5+","IELTS 7.0+","STEM program"]}],
+   rankings:{qs:97,times:52,arwu:87},livingCost:1400,accreditation:"SACSCOC",internships:true,employability:93},
+  {id:50,name:"University of Groningen",short:"Groningen",country:"Netherlands",city:"Groningen",flag:"🇳🇱",rank:50,ielts:6.0,gpa:3.2,acceptance:52,tuition:12900,scholarship:48,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/University_of_Groningen_Academy_Building.jpg/1280px-University_of_Groningen_Academy_Building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/University_of_Groningen_logo.svg/200px-University_of_Groningen_logo.svg.png",tags:["Affordable","Research","International"],programs:["Economics","CS","Psychology","Medicine","Law"],deadline:{fall:"May 1",spring:"N/A"},visa:"MVV Permit",workAllowed:"16h/week",
+   scholarships:[{name:"University of Groningen Scholarship",amount:"€5,000 + partial tuition",details:"For high-achieving non-EEA students",requirements:["Non-EU","GPA 3.0+","Motivation letter"]}],
+   rankings:{qs:150,times:151,arwu:170},livingCost:900,accreditation:"NVAO",internships:true,employability:87},
+
+  // Additional 20 universities
+  {id:51,name:"Seoul National University",short:"SNU",country:"South Korea",city:"Seoul",flag:"🇰🇷",rank:51,ielts:6.5,gpa:3.5,acceptance:28,tuition:5600,scholarship:65,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Seoul_National_University_Building.jpg/1280px-Seoul_National_University_Building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Seoul_National_University_emblem.svg/200px-Seoul_National_University_emblem.svg.png",tags:["Asia Top","Research","Low Tuition"],programs:["Engineering","Medicine","Business","Law","Social Science"],deadline:{fall:"Sep 30",spring:"Feb 28"},visa:"D-2 Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"Korean Government Scholarship (GKS)",amount:"Full tuition + ₩900,000/month",details:"NIIED scholarship. Covers tuition, living, Korean language training.",requirements:["Under 25 (Bachelor) or 40 (Master/PhD)","GPA 2.64+","Health certificate","Apply via embassy"]}],
+   rankings:{qs:31,times:56,arwu:101},livingCost:900,accreditation:"KEEPH",internships:true,employability:91},
+  {id:52,name:"KAIST",short:"KAIST",country:"South Korea",city:"Daejeon",flag:"🇰🇷",rank:52,ielts:6.5,gpa:3.6,acceptance:23,tuition:0,scholarship:80,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/KAIST_main_building.jpg/1280px-KAIST_main_building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/KAIST_Logo.svg/200px-KAIST_Logo.svg.png",tags:["Free Tuition","STEM","Research"],programs:["CS","Engineering","Physics","Chemistry","Bioengineering"],deadline:{fall:"Sep 30",spring:"Feb"},visa:"D-2 Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"KAIST Fellowship",amount:"Full tuition + ₩350,000/month + accommodation",details:"For all admitted international students in degree programs",requirements:["Admission offer","Research proposal for PhD"]}],
+   rankings:{qs:56,times:83,arwu:201},livingCost:700,accreditation:"KEEPH",internships:true,employability:93},
+  {id:53,name:"University of Vienna",short:"U Vienna",country:"Austria",city:"Vienna",flag:"🇦🇹",rank:53,ielts:6.0,gpa:3.2,acceptance:55,tuition:1500,scholarship:48,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/University_of_Vienna_%28front%29.jpg/1280px-University_of_Vienna_%28front%29.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/University_of_Vienna_seal.svg/200px-University_of_Vienna_seal.svg.png",tags:["Low Tuition","Humanities","Culture"],programs:["Law","Philosophy","Medicine","Social Science","Natural Science"],deadline:{fall:"Mar 31",spring:"Oct 31"},visa:"Austrian Residence Permit",workAllowed:"20h/week",
+   scholarships:[{name:"OeAD Scholarship",amount:"€1,200/month",details:"Austrian Exchange Service scholarship for outstanding international students",requirements:["Academic excellence","Research plan","Under 35"]}],
+   rankings:{qs:137,times:151,arwu:155},livingCost:1000,accreditation:"AQ Austria",internships:true,employability:85},
+  {id:54,name:"Charles University Prague",short:"Charles U",country:"Czech Republic",city:"Prague",flag:"🇨🇿",rank:54,ielts:6.0,gpa:3.0,acceptance:60,tuition:2000,scholarship:42,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Prague_historical_academic_building.jpg/1280px-Prague_historical_academic_building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Charles_University_in_Prague_logo.svg/200px-Charles_University_in_Prague_logo.svg.png",tags:["Affordable","Historic","Central Europe"],programs:["Medicine","Law","Humanities","Science","Social Science"],deadline:{fall:"Apr 30",spring:"Oct 31"},visa:"Czech Long-stay Visa",workAllowed:"Unlimited within permit",
+   scholarships:[{name:"Czech Government Scholarship",amount:"Full tuition + CZK 10,000/month",details:"Czech Republic government scholarships for developing countries",requirements:["Apply via Czech embassy","Under 26","Academic merit"]}],
+   rankings:{qs:261,times:301,arwu:401},livingCost:700,accreditation:"NAQA CZ",internships:true,employability:82},
+  {id:55,name:"KU Leuven",short:"KU Leuven",country:"Belgium",city:"Leuven",flag:"🇧🇪",rank:55,ielts:6.5,gpa:3.4,acceptance:35,tuition:9300,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/KU_Leuven_-_University_Hall.jpg/1280px-KU_Leuven_-_University_Hall.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/KU_Leuven_logo.svg/200px-KU_Leuven_logo.svg.png",tags:["Research","Engineering","Catholic"],programs:["Engineering","Medicine","Science","Law","Humanities"],deadline:{fall:"Mar 15",spring:"N/A"},visa:"Belgian D-Visa",workAllowed:"20h/week",
+   scholarships:[{name:"KU Leuven Scholarships",amount:"€5,000-€20,000",details:"Various merit and need-based scholarships for international students",requirements:["Admission offer","Academic excellence","Financial need (some)"]}],
+   rankings:{qs:74,times:45,arwu:90},livingCost:1000,accreditation:"NVAO",internships:true,employability:90},
+  {id:56,name:"University of Bonn",short:"U Bonn",country:"Germany",city:"Bonn",flag:"🇩🇪",rank:56,ielts:6.0,gpa:3.2,acceptance:48,tuition:300,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Universitaet_Bonn_Hauptgebaeude.jpg/1280px-Universitaet_Bonn_Hauptgebaeude.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Uni-bonn-logo.svg/200px-Uni-bonn-logo.svg.png",tags:["Free Tuition","Science","Research"],programs:["Mathematics","Physics","Chemistry","Agriculture","Law"],deadline:{fall:"Jul 15",spring:"Jan 15"},visa:"Student Visa",workAllowed:"120 days/year",
+   scholarships:[{name:"Konrad-Adenauer-Stiftung",amount:"€934/month",details:"German political foundation scholarships for international students",requirements:["Academic excellence","Political interest","German B2 or IELTS 6.0"]}],
+   rankings:{qs:201,times:176,arwu:95},livingCost:850,accreditation:"EQAR",internships:true,employability:87},
+  {id:57,name:"University of Zurich",short:"UZH",country:"Switzerland",city:"Zurich",flag:"🇨🇭",rank:57,ielts:7.0,gpa:3.5,acceptance:30,tuition:2500,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/UniversityZurich_MainBuilding.jpg/1280px-UniversityZurich_MainBuilding.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/University_of_Zurich_logo.svg/200px-University_of_Zurich_logo.svg.png",tags:["Switzerland","Medicine","Research"],programs:["Medicine","Law","Economics","Science","Humanities"],deadline:{fall:"Dec 31",spring:"N/A"},visa:"Swiss Student Permit",workAllowed:"15h/week",
+   scholarships:[{name:"UZH Forschungskredit",amount:"CHF 50,000-100,000 for PhD",details:"Research funding for doctoral candidates",requirements:["PhD enrollment","Research proposal","Supervisor"]}],
+   rankings:{qs:92,times:68,arwu:64},livingCost:2000,accreditation:"Swiss Accred.",internships:true,employability:91},
+  {id:58,name:"Queensland University of Technology",short:"QUT",country:"Australia",city:"Brisbane, QLD",flag:"🇦🇺",rank:58,ielts:6.5,gpa:3.2,acceptance:72,tuition:35000,scholarship:50,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/QUT_Gardens_Point_campus.jpg/1280px-QUT_Gardens_Point_campus.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Queensland_University_of_Technology_logo.svg/200px-Queensland_University_of_Technology_logo.svg.png",tags:["Technology","Business","Creative Industries"],programs:["Business","IT","Engineering","Creative Arts","Law"],deadline:{fall:"Nov 30 (Feb)",spring:"May 31"},visa:"Student Visa 500",workAllowed:"48h/fortnight",
+   scholarships:[{name:"QUT Excellence Scholarship",amount:"AUD $10,000/year",details:"For high-achieving international undergraduate students",requirements:["Academic merit","IELTS 6.5+","Application"]}],
+   rankings:{qs:216,times:301,arwu:401},livingCost:1300,accreditation:"TEQSA",internships:true,employability:87},
+  {id:59,name:"University of Auckland",short:"UoA",country:"New Zealand",city:"Auckland",flag:"🇳🇿",rank:59,ielts:6.5,gpa:3.3,acceptance:55,tuition:35000,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/University_of_Auckland_Old_Arts_Building.jpg/1280px-University_of_Auckland_Old_Arts_Building.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/The_University_of_Auckland_Logo.svg/200px-The_University_of_Auckland_Logo.svg.png",tags:["New Zealand","Research","Pacific"],programs:["Engineering","Business","Medicine","Law","Arts"],deadline:{fall:"Dec 1",spring:"Jul 1"},visa:"NZ Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"University of Auckland International Student Excellence",amount:"NZD $10,000",details:"For top international undergraduate students",requirements:["Academic excellence","Admission offer"]}],
+   rankings:{qs:65,times:173,arwu:201},livingCost:1300,accreditation:"TEC NZ",internships:true,employability:88},
+  {id:60,name:"University of São Paulo",short:"USP",country:"Brazil",city:"São Paulo",flag:"🇧🇷",rank:60,ielts:6.0,gpa:3.2,acceptance:40,tuition:0,scholarship:55,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cidade_Universitaria_USP.jpg/1280px-Cidade_Universitaria_USP.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Universidade_de_S%C3%A3o_Paulo_coat_of_arms.svg/200px-Universidade_de_S%C3%A3o_Paulo_coat_of_arms.svg.png",tags:["Free Tuition","Latin America","Research"],programs:["Engineering","Medicine","Law","Agronomy","Dentistry"],deadline:{fall:"Oct 15",spring:"N/A"},visa:"VITEM IV",workAllowed:"20h/week",
+   scholarships:[{name:"CNPq-TWAS Fellowship",amount:"Full tuition + BRL 2,200/month",details:"For students from developing countries pursuing PhDs",requirements:["PhD admission","Research proposal","Academic excellence"]}],
+   rankings:{qs:95,times:251,arwu:101},livingCost:600,accreditation:"INEP Brazil",internships:true,employability:85},
+  {id:61,name:"Indian Institute of Technology Bombay",short:"IIT Bombay",country:"India",city:"Mumbai",flag:"🇮🇳",rank:61,ielts:6.5,gpa:3.5,acceptance:15,tuition:3000,scholarship:60,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/IIT_Bombay_main_gate.jpg/1280px-IIT_Bombay_main_gate.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/IIT_Bombay_Logo.svg/200px-IIT_Bombay_Logo.svg.png",tags:["STEM","Asia","Low Tuition"],programs:["CS","Engineering","Chemistry","Physics","Management"],deadline:{fall:"Mar 31",spring:"N/A"},visa:"Student Visa",workAllowed:"Limited",
+   scholarships:[{name:"IITB International Fellow",amount:"Full tuition + stipend",details:"For outstanding international PhD students",requirements:["PhD application","Research proposal","Academic excellence"]}],
+   rankings:{qs:149,times:351,arwu:401},livingCost:400,accreditation:"NAAC India",internships:true,employability:90},
+  {id:62,name:"Universität Stuttgart",short:"Stuttgart",country:"Germany",city:"Stuttgart",flag:"🇩🇪",rank:62,ielts:6.0,gpa:3.2,acceptance:42,tuition:1500,scholarship:48,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Universitaet_Stuttgart_Vaihingen.jpg/1280px-Universitaet_Stuttgart_Vaihingen.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Stuttgart_Uni_Logo.svg/200px-Stuttgart_Uni_Logo.svg.png",tags:["Engineering","Automotive","Research"],programs:["Engineering","Architecture","CS","Natural Science","Humanities"],deadline:{fall:"May 31",spring:"N/A"},visa:"Student Visa",workAllowed:"120 days/year",
+   scholarships:[{name:"Baden-Württemberg Scholarship",amount:"€7,200 total",details:"For international students from partner universities",requirements:["Partner university enrollment","Academic merit","IELTS 6.0+"]}],
+   rankings:{qs:247,times:251,arwu:301},livingCost:900,accreditation:"EQAR",internships:true,employability:88},
+  {id:63,name:"Hong Kong University of Science and Technology",short:"HKUST",country:"Hong Kong",city:"Hong Kong",flag:"🇭🇰",rank:63,ielts:6.5,gpa:3.5,acceptance:26,tuition:20450,scholarship:60,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/HKUST_Main_Building_Atrium.jpg/1280px-HKUST_Main_Building_Atrium.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/HKUST_logo.svg/200px-HKUST_logo.svg.png",tags:["Business","STEM","Asia Finance"],programs:["Business","CS","Engineering","Science","Social Science"],deadline:{fall:"Nov 1",spring:"May 1"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"HKUST Scholarship",amount:"Full tuition + HKD 120,000/year",details:"For outstanding undergraduates. Need-blind for admission.",requirements:["Academic excellence","IELTS 6.5+","Application"]}],
+   rankings:{qs:40,times:60,arwu:201},livingCost:1500,accreditation:"HKCAAVQ",internships:true,employability:92},
+  {id:64,name:"Monash University",short:"Monash",country:"Australia",city:"Melbourne, VIC",flag:"🇦🇺",rank:64,ielts:6.5,gpa:3.3,acceptance:68,tuition:38000,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Monash_University_Building_E.jpg/1280px-Monash_University_Building_E.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Monash_University_logo.svg/200px-Monash_University_logo.svg.png",tags:["Research","Medicine","Business"],programs:["Medicine","Business","Engineering","Law","Education"],deadline:{fall:"Oct 31 (Feb)",spring:"Jun 30"},visa:"Student Visa 500",workAllowed:"48h/fortnight",
+   scholarships:[{name:"Monash International Merit Scholarship",amount:"AUD $10,000/year",details:"For international students with outstanding academic record",requirements:["Admission offer","Academic excellence"]}],
+   rankings:{qs:37,times:84,arwu:83},livingCost:1400,accreditation:"TEQSA",internships:true,employability:90},
+  {id:65,name:"University of Warsaw",short:"UW",country:"Poland",city:"Warsaw",flag:"🇵🇱",rank:65,ielts:6.0,gpa:3.0,acceptance:55,tuition:2500,scholarship:45,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Auditorium_Maximum_University_of_Warsaw.jpg/1280px-Auditorium_Maximum_University_of_Warsaw.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Seal_of_the_University_of_Warsaw.svg/200px-Seal_of_the_University_of_Warsaw.svg.png",tags:["Affordable","Central Europe","Research"],programs:["Humanities","Law","Social Science","Science","Economics"],deadline:{fall:"Jun 30",spring:"Dec 31"},visa:"Polish Long-stay Visa D",workAllowed:"Unlimited",
+   scholarships:[{name:"Polish Government Scholarship",amount:"PLN 1,500/month",details:"Polish government scholarships for international students",requirements:["Apply via Polish embassy","Academic merit","Under 35"]}],
+   rankings:{qs:321,times:401,arwu:501},livingCost:600,accreditation:"PKA Poland",internships:true,employability:80},
+  {id:66,name:"Trinity College Dublin",short:"TCD",country:"Ireland",city:"Dublin",flag:"🇮🇪",rank:66,ielts:6.5,gpa:3.4,acceptance:38,tuition:23000,scholarship:52,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Trinity_College_Dublin_Front_Gate.jpg/1280px-Trinity_College_Dublin_Front_Gate.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Trinity_College_Dublin.svg/200px-Trinity_College_Dublin.svg.png",tags:["Ireland","Humanities","EU-access"],programs:["Law","Business","Engineering","Science","Arts"],deadline:{fall:"Feb 1",spring:"N/A"},visa:"Irish Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"TCD Global Excellence Scholarship",amount:"€5,000/year",details:"For top international students in all disciplines",requirements:["Academic excellence","IELTS 6.5+","Application"]}],
+   rankings:{qs:81,times:155,arwu:201},livingCost:1500,accreditation:"QQI Ireland",internships:true,employability:89},
+  {id:67,name:"Sapienza University of Rome",short:"Sapienza",country:"Italy",city:"Rome",flag:"🇮🇹",rank:67,ielts:6.0,gpa:3.0,acceptance:65,tuition:3000,scholarship:45,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Sapienza_UniversitaRoma.jpg/1280px-Sapienza_UniversitaRoma.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Universit%C3%A0_La_Sapienza_%28logo%29.svg/200px-Universit%C3%A0_La_Sapienza_%28logo%29.svg.png",tags:["Historic","Affordable","Italy"],programs:["Architecture","Medicine","Law","Humanities","Engineering"],deadline:{fall:"Jul 31",spring:"Dec 31"},visa:"Italian Student Visa D",workAllowed:"20h/week",
+   scholarships:[{name:"Sapienza International Scholarship",amount:"€1,000-€5,000",details:"For non-EU international students with high merit",requirements:["Non-EU nationality","Academic merit","Financial need"]}],
+   rankings:{qs:171,times:201,arwu:175},livingCost:1000,accreditation:"ANVUR Italy",internships:true,employability:83},
+  {id:68,name:"Bocconi University",short:"Bocconi",country:"Italy",city:"Milan",flag:"🇮🇹",rank:68,ielts:7.0,gpa:3.5,acceptance:22,tuition:15000,scholarship:55,fullScholarship:false,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Bocconi_University_front.jpg/1280px-Bocconi_University_front.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Bocconi_University_Logo.svg/200px-Bocconi_University_Logo.svg.png",tags:["Business","Finance","Europe Top"],programs:["Economics","Management","Finance","Law","Data Science"],deadline:{fall:"Mar 1",spring:"N/A"},visa:"Italian Student Visa D",workAllowed:"20h/week",
+   scholarships:[{name:"Bocconi International Excellence Award",amount:"Full tuition + €8,000/year",details:"For the most outstanding international applicants worldwide",requirements:["Academic excellence","Leadership","IELTS 7.0+","Application"]}],
+   rankings:{qs:7,times:32,arwu:"N/A"},livingCost:1300,accreditation:"ANVUR Italy",internships:true,employability:92},
+  {id:69,name:"University of Cape Town",short:"UCT",country:"South Africa",city:"Cape Town",flag:"🇿🇦",rank:69,ielts:6.0,gpa:3.2,acceptance:45,tuition:8000,scholarship:55,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/UCT_front_view.jpg/1280px-UCT_front_view.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/UCT_Coat_of_Arms.svg/200px-UCT_Coat_of_Arms.svg.png",tags:["Africa Top","Research","Affordable"],programs:["Medicine","Engineering","Law","Business","Social Science"],deadline:{fall:"Jul 31",spring:"N/A"},visa:"South Africa Study Visa",workAllowed:"Limited",
+   scholarships:[{name:"UCT International Scholarship",amount:"Full tuition + R5,000/month",details:"For outstanding international postgraduate students",requirements:["Academic excellence","Research proposal","Admission"]}],
+   rankings:{qs:226,times:195,arwu:401},livingCost:500,accreditation:"CHE SA",internships:true,employability:84},
+  {id:70,name:"University of Chile",short:"UChile",country:"Chile",city:"Santiago",flag:"🇨🇱",rank:70,ielts:6.0,gpa:3.0,acceptance:50,tuition:4000,scholarship:50,fullScholarship:true,image:"https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Casa_Central_Universidad_de_Chile.jpg/1280px-Casa_Central_Universidad_de_Chile.jpg",logo:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/University_of_Chile.svg/200px-University_of_Chile.svg.png",tags:["Latin America","Affordable","Research"],programs:["Law","Medicine","Engineering","Social Science","Arts"],deadline:{fall:"Nov 30",spring:"N/A"},visa:"Student Visa",workAllowed:"20h/week",
+   scholarships:[{name:"BECAS Chile",amount:"Full tuition + CLP 750,000/month",details:"Chilean government scholarship for postgraduate studies",requirements:["Chilean national or PR","Academic excellence","Research area match"]}],
+   rankings:{qs:185,times:301,arwu:301},livingCost:600,accreditation:"CNA Chile",internships:true,employability:80}
+];
+
+const COUNTRIES = [
+  {name:"USA",flag:"🇺🇸",tuitionRange:"$20,000–$65,000",living:"$1,200–$2,800/month",partTime:"20h/week (on-campus F-1)",visa:"F-1 Student Visa",visaProcess:"Apply SEVIS → DS-160 → Embassy Interview (3-6 months)",postGrad:"OPT 1-3 years, H-1B",currency:"USD",language:"English"},
+  {name:"UK",flag:"🇬🇧",tuitionRange:"£10,000–£38,000",living:"£900–£2,000/month",partTime:"20h/week",visa:"UK Student Visa",visaProcess:"CAS letter → Online application → Biometrics (3-6 months)",postGrad:"Graduate Route 2 years",currency:"GBP",language:"English"},
+  {name:"Germany",flag:"🇩🇪",tuitionRange:"€0–€3,000 (semester fees only)",living:"€800–€1,200/month",partTime:"120 full days/year",visa:"German Student Visa",visaProcess:"Embassy application → Blocked account €11,208 → Visa (2-3 months)",postGrad:"Job seeker visa 18 months",currency:"EUR",language:"German/English"},
+  {name:"Canada",flag:"🇨🇦",tuitionRange:"CAD $15,000–$55,000",living:"CAD $1,200–$2,000/month",partTime:"20h/week off-campus",visa:"Canadian Study Permit",visaProcess:"Online via IRCC → Biometrics → Letter of Introduction (2-4 months)",postGrad:"PGWP 1-3 years",currency:"CAD",language:"English/French"},
+  {name:"Australia",flag:"🇦🇺",tuitionRange:"AUD $20,000–$50,000",living:"AUD $1,400–$2,500/month",partTime:"48h/fortnight",visa:"Student Visa (500)",visaProcess:"Online application → Health check → Grant (4-8 weeks)",postGrad:"Graduate Temp Visa 485, 2-4 years",currency:"AUD",language:"English"},
+  {name:"Netherlands",flag:"🇳🇱",tuitionRange:"€10,000–€20,000",living:"€900–€1,400/month",partTime:"16h/week",visa:"MVV + Residence Permit",visaProcess:"MVV application → IND Residence Permit (4-8 weeks)",postGrad:"Job seeker visa 1 year",currency:"EUR",language:"English"},
+  {name:"France",flag:"🇫🇷",tuitionRange:"€3,000–€15,000",living:"€900–€1,500/month",partTime:"964 hours/year",visa:"Long-stay Student Visa",visaProcess:"Campus France pre-registration → Visa (4-8 weeks)",postGrad:"APS 2 years",currency:"EUR",language:"French/English"},
+  {name:"Sweden",flag:"🇸🇪",tuitionRange:"Free for PhD; SEK 120,000–180,000/year for Master",living:"SEK 9,000–12,000/month",partTime:"Unlimited",visa:"Swedish Residence Permit",visaProcess:"Online via Migrationsverket → Biometrics (4-8 weeks)",postGrad:"Job seeker 6-12 months",currency:"SEK",language:"English"},
+  {name:"Switzerland",flag:"🇨🇭",tuitionRange:"CHF 730–3,000/year",living:"CHF 1,500–2,500/month",partTime:"15h/week",visa:"Swiss Student Permit",visaProcess:"Canton permit application → Arrival notification (2-4 weeks)",postGrad:"Job seeker 6 months",currency:"CHF",language:"German/French/English"},
+  {name:"Singapore",flag:"🇸🇬",tuitionRange:"SGD $20,000–$40,000",living:"SGD $1,200–$2,000/month",partTime:"16h/week",visa:"Student Pass",visaProcess:"SOLAR application → ICA approval (4-6 weeks)",postGrad:"Employment Pass or EP",currency:"SGD",language:"English"},
+  {name:"South Korea",flag:"🇰🇷",tuitionRange:"₩4,000,000–₩9,000,000/year",living:"₩600,000–₩1,200,000/month",partTime:"20h/week",visa:"D-2 Student Visa",visaProcess:"Admission → Embassy application → Arrival registration",postGrad:"D-10 job seeker or E-series work visa",currency:"KRW",language:"Korean/English"},
+  {name:"Japan",flag:"🇯🇵",tuitionRange:"¥500,000–¥1,200,000/year",living:"¥80,000–¥150,000/month",partTime:"28h/week",visa:"Student Visa",visaProcess:"CoE application via university → Embassy → 2-4 weeks",postGrad:"Designated Activity visa",currency:"JPY",language:"Japanese"},
+  {name:"China",flag:"🇨🇳",tuitionRange:"¥25,000–¥50,000/year",living:"¥3,000–¥6,000/month",partTime:"Limited",visa:"X1/X2 Student Visa",visaProcess:"JW202 form → Embassy application → ARC on arrival",postGrad:"Z work visa",currency:"CNY",language:"Chinese/English (programs)"},
+  {name:"Italy",flag:"🇮🇹",tuitionRange:"€1,000–$15,000",living:"€800–€1,400/month",partTime:"20h/week",visa:"Italian Student Visa D",visaProcess:"Pre-enrollment → Embassy visa → Permit of Stay",postGrad:"Job seeker 12 months",currency:"EUR",language:"Italian/English"},
+  {name:"Austria",flag:"🇦🇹",tuitionRange:"€1,500/year",living:"€900–€1,400/month",partTime:"20h/week",visa:"Austrian Residence Permit",visaProcess:"Embassy application → Vienna registration (2-4 months)",postGrad:"Red-white-red card",currency:"EUR",language:"German/English"}
+];
+
+// ===========================
+// TRANSLATIONS
+// ===========================
+const i18n = {
+  en:{
+    nav_home:"Home",nav_unis:"Universities",nav_countries:"Countries",nav_calc:"Chances",nav_roadmap:"Roadmap",nav_docs:"Documents",nav_premium:"Premium ⭐",
+    hero_badge:"Official Data Verified 2026",hero_title:"Your Path to the <span>World's Best</span><br>Universities Starts Here",hero_sub:"Discover 70+ top universities, calculate your admission chances, generate your application roadmap — all in one place.",
+    hero_btn1:"Explore Universities",hero_btn2:"Check My Chances",stat1:"Top Universities",stat2:"Countries",stat3:"Scholarships",stat4:"Updated Data",
+    featured_title:"Featured Universities",featured_sub:"Hand-picked top institutions with full scholarship opportunities",view_all:"View All 70 Universities →",
+    unis_title:"70 Top Universities 2026",unis_sub:"Filter by country, budget, IELTS score and see scholarship probability",
+    f_country:"Country",f_degree:"Degree",f_budget:"Budget (USD/year)",f_sort:"Sort by",f_reset:"Reset",
+    calc_title:"🎯 Admission Chances Calculator",calc_sub:"Fill in your profile and get instant admission probability with tips",
+    calc_uni:"🏛 University",calc_degree:"🎓 Degree Level",calc_gpa:"📊 GPA (0 - 4.0 scale)",calc_activities:"🏆 Extracurricular Activities",calc_rec:"📩 Recommendation Letters",calc_btn:"Calculate My Chances →",
+    result_title:"Your Admission Analysis",result_empty:"Fill in your profile to see results",deadlines:"Key Deadlines",get_advice:"Get Expert Advice",
+    roadmap_title:"📅 Application Roadmap Generator",roadmap_sub:"Automatic personalized timeline for your application journey",rm_country:"Country",rm_degree:"Degree",rm_intake:"Intake",rm_generate:"Generate →",rm_empty:"Select your destination and click Generate to see your personalized roadmap",
+    docs_title:"📄 Document Builder",docs_sub:"Generate professional documents for your application",doc_sop:"Motivation Letter",doc_cv:"Europass CV",doc_visa:"Visa Cover Letter",doc_ielts:"IELTS Study Plan",
+    doc_yourname:"Your Full Name",doc_uniname:"University Name",doc_program:"Program / Field",doc_degree2:"Degree Level",doc_why:"Why this university / program?",doc_goals:"Career goals",generate:"Generate Motivation Letter",
+    prem_title:"Unlock Your Full<br><span style='color:var(--gold-light)'>Application Potential</span>",prem_sub:"Step-by-step guidance, AI-powered documents, and expert mentorship",
+    prem_contact:"Questions? Contact us:",p_for:"For students planning to study abroad",p_for2:"Full application support",popular:"POPULAR",p_start:"Get Started",p_start2:"Start Pro Plan →",
+    countries_title:"Study Destinations 2026",countries_sub:"Cost of living, part-time work rules, visa process for each country",
+    map_title:"Universities on the Map",map_sub:"Click on a dot to see the university"
+  },
+  ru:{
+    nav_home:"Главная",nav_unis:"Университеты",nav_countries:"Страны",nav_calc:"Шансы",nav_roadmap:"Дорожная карта",nav_docs:"Документы",nav_premium:"Премиум ⭐",
+    hero_badge:"Официальные данные подтверждены 2026",hero_title:"Ваш путь к <span>лучшим</span><br>университетам мира начинается здесь",hero_sub:"Откройте 70+ ведущих университетов, рассчитайте шансы на поступление, создайте дорожную карту — всё в одном месте.",
+    hero_btn1:"Смотреть университеты",hero_btn2:"Проверить шансы",stat1:"Ведущих университетов",stat2:"Стран",stat3:"Стипендий",stat4:"Обновлено",
+    featured_title:"Топ университеты",featured_sub:"Отобранные лучшие учреждения с возможностями полного финансирования",view_all:"Все 70 университетов →",
+    unis_title:"70 лучших университетов 2026",unis_sub:"Фильтрация по стране, бюджету, баллу IELTS и вероятности стипендии",
+    f_country:"Страна",f_degree:"Степень",f_budget:"Бюджет (USD/год)",f_sort:"Сортировка",f_reset:"Сбросить",
+    calc_title:"🎯 Калькулятор шансов поступления",calc_sub:"Заполните профиль и получите мгновенную оценку шансов с советами",
+    calc_uni:"🏛 Университет",calc_degree:"🎓 Уровень обучения",calc_gpa:"📊 GPA (0 - 4.0)",calc_activities:"🏆 Внеучебная деятельность",calc_rec:"📩 Рекомендательные письма",calc_btn:"Рассчитать мои шансы →",
+    result_title:"Анализ поступления",result_empty:"Заполните профиль для просмотра результатов",deadlines:"Ключевые сроки",get_advice:"Получить совет эксперта",
+    roadmap_title:"📅 Генератор дорожной карты",roadmap_sub:"Автоматический персонализированный план для вашей заявки",rm_country:"Страна",rm_degree:"Степень",rm_intake:"Семестр поступления",rm_generate:"Создать →",rm_empty:"Выберите направление и нажмите «Создать» для получения личного плана",
+    docs_title:"📄 Конструктор документов",docs_sub:"Создайте профессиональные документы для вашей заявки",doc_sop:"Мотивационное письмо",doc_cv:"Резюме Europass",doc_visa:"Сопроводительное письмо для визы",doc_ielts:"План подготовки к IELTS",
+    doc_yourname:"Ваше полное имя",doc_uniname:"Название университета",doc_program:"Программа / Специальность",doc_degree2:"Уровень обучения",doc_why:"Почему этот университет / программа?",doc_goals:"Карьерные цели",generate:"Создать мотивационное письмо",
+    prem_title:"Раскройте полный<br><span style='color:var(--gold-light)'>потенциал вашей заявки</span>",prem_sub:"Пошаговое руководство, ИИ-документы и поддержка экспертов",
+    prem_contact:"Вопросы? Свяжитесь с нами:",p_for:"Для студентов, планирующих учёбу за рубежом",p_for2:"Полная поддержка заявки",popular:"ПОПУЛЯРНЫЙ",p_start:"Начать",p_start2:"Начать Pro →",
+    countries_title:"Направления учёбы 2026",countries_sub:"Стоимость жизни, правила частичной занятости, визовый процесс",
+    map_title:"Университеты на карте",map_sub:"Нажмите на точку, чтобы увидеть университет"
+  },
+  ky:{
+    nav_home:"Башкы бет",nav_unis:"Университеттер",nav_countries:"Өлкөлөр",nav_calc:"Мүмкүнчүлүк",nav_roadmap:"Жол картасы",nav_docs:"Документтер",nav_premium:"Премиум ⭐",
+    hero_badge:"Расмий маалыматтар 2026-жылы текшерилген",hero_title:"Дүйнөнүн <span>мыкты</span><br>университеттерине жолуңуз бул жерден башталат",hero_sub:"70+ мыкты университетти ачыңыз, кабыл алуу мүмкүнчүлүгүңүздү эсептеңиз — баары бир жерде.",
+    hero_btn1:"Университеттерди кароо",hero_btn2:"Мүмкүнчүлүктү текшерүү",stat1:"Мыкты университет",stat2:"Өлкө",stat3:"Стипендия",stat4:"Жаңыртылды",
+    featured_title:"Тандалган университеттер",featured_sub:"Толук каржылоо мүмкүнчүлүктөрү бар мыкты мекемелер",view_all:"70 университеттин баарын кароо →",
+    unis_title:"2026 жылы 70 мыкты университет",unis_sub:"Өлкө, бюджет, IELTS баллы боюнча чыпкалаңыз",
+    f_country:"Өлкө",f_degree:"Даража",f_budget:"Бюджет (USD/жыл)",f_sort:"Иреттөө",f_reset:"Баштапкы абал",
+    calc_title:"🎯 Кабыл алуу мүмкүнчүлүгүнүн калькулятору",calc_sub:"Профилиңизди толтуруп, ыкчам баа алыңыз",
+    calc_uni:"🏛 Университет",calc_degree:"🎓 Окуу деңгээли",calc_gpa:"📊 GPA (0 - 4.0)",calc_activities:"🏆 Класстан тышкары иш",calc_rec:"📩 Сунуш каттары",calc_btn:"Мүмкүнчүлүктү эсептөө →",
+    result_title:"Кабыл алуу анализи",result_empty:"Натыйжаларды көрүү үчүн профилиңизди толтуруңуз",deadlines:"Негизги мөөнөттөр",get_advice:"Эксперттик кеңеш алуу",
+    roadmap_title:"📅 Жол картасы генератору",roadmap_sub:"Сиздин өтүнмөңүз үчүн жекелештирилген автоматтык план",rm_country:"Өлкө",rm_degree:"Даража",rm_intake:"Окуу семестри",rm_generate:"Түзүү →",rm_empty:"Багытыңызды тандап, «Түзүү» баскычын басыңыз",
+    docs_title:"📄 Документ түзүүчүсү",docs_sub:"Өтүнмөңүз үчүн кесиптик документтерди түзүңүз",doc_sop:"Мотивациялык кат",doc_cv:"Europass Резюме",doc_visa:"Виза каттама каты",doc_ielts:"IELTS окуу планы",
+    doc_yourname:"Толук атыңыз",doc_uniname:"Университеттин аты",doc_program:"Программа / Адистик",doc_degree2:"Окуу деңгээли",doc_why:"Эмне үчүн бул университет?",doc_goals:"Карьера максаттары",generate:"Мотивациялык кат түзүү",
+    prem_title:"Өтүнмөңүздүн толук<br><span style='color:var(--gold-light)'>потенциалын ачыңыз</span>",prem_sub:"Кадам-кадам нускаман, AI документтери жана эксперттик колдоо",
+    prem_contact:"Суроолор барбы? Биз менен байланышыңыз:",p_for:"Чет өлкөдө окууну пландаштырган студенттер үчүн",p_for2:"Толук өтүнмө колдоосу",popular:"ПОПУЛЯРДУУ",p_start:"Баштоо",p_start2:"Pro планды баштоо →",
+    countries_title:"Окуу багыттары 2026",countries_sub:"Жашоо баасы, жарым жумуш эрежелери, виза процесси",
+    map_title:"Университеттер картада",map_sub:"Университетти көрүү үчүн чекитти басыңыз"
+  }
+};
+
+let currentLang = 'en';
+
+function setLang(lang) {
+  currentLang = lang;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b => { if(b.textContent.trim().toLowerCase() === lang) b.classList.add('active'); });
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if(i18n[lang][key]) el.textContent = i18n[lang][key];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const key = el.getAttribute('data-i18n-html');
+    if(i18n[lang][key]) el.innerHTML = i18n[lang][key];
+  });
+}
+
+// ===========================
+// NAVIGATION
+// ===========================
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  const link = document.querySelector(`.nav-link[data-page="${id}"]`);
+  if(link) link.classList.add('active');
+  window.scrollTo(0,0);
+  if(id==='universities') renderAllUnis();
+  if(id==='countries') renderCountries();
+  if(id==='premium') renderMap();
+  if(id==='calculator') populateCalcDropdown();
+}
+
+// ===========================
+// RENDER UNIVERSITY CARD
+// ===========================
+function renderUniCard(uni, showProb=false, ielts=null, budget=null) {
+  const prob = calcScholarProb(uni, ielts, budget);
+  return `<div class="uni-card fade-up" onclick="openUniModal(${uni.id})">
+    <div class="uni-card-img">
+      <img src="${uni.image}" alt="${uni.name}" onerror="this.style.display='none'">
+      <div class="uni-card-img-overlay"></div>
+      <div class="uni-card-rank">#${uni.rank} QS</div>
+      <div class="uni-card-country">${uni.flag} ${uni.country}</div>
+    </div>
+    <div class="uni-card-body">
+      <div class="uni-card-header">
+        <div class="uni-logo"><img src="${uni.logo}" alt="${uni.short}" onerror="this.parentNode.textContent='🏛'"></div>
+        <div>
+          <div class="uni-name">${uni.name}</div>
+          <div class="uni-location">📍 ${uni.city}</div>
+          <div class="uni-badge">✔ Official 2026 &nbsp; 🎓 Accredited</div>
+        </div>
+      </div>
+      <div class="uni-meta">
+        <div class="uni-meta-item"><div class="uni-meta-val">${uni.acceptance}%</div><div class="uni-meta-key">Acceptance</div></div>
+        <div class="uni-meta-item"><div class="uni-meta-val">${uni.ielts}</div><div class="uni-meta-key">Min IELTS</div></div>
+        <div class="uni-meta-item"><div class="uni-meta-val">$${(uni.tuition/1000).toFixed(0)}k</div><div class="uni-meta-key">Tuition/yr</div></div>
+        <div class="uni-meta-item"><div class="uni-meta-val">${uni.scholarship}%</div><div class="uni-meta-key">Aid Rate</div></div>
+      </div>
+      <div class="uni-tags">
+        ${uni.tags.map(t=>`<span class="tag tag-teal">${t}</span>`).join('')}
+        ${uni.fullScholarship ? '<span class="tag tag-gold">💰 Full Scholarship</span>' : ''}
+      </div>
+      <div class="scholarship-prob">
+        <span style="font-size:12px;color:var(--teal);white-space:nowrap">Scholarship:</span>
+        <div class="prob-bar"><div class="prob-fill" style="width:${prob}%"></div></div>
+        <span class="prob-text">${prob}%</span>
+      </div>
+      <div class="uni-card-footer">
+        <button class="btn-sm btn-sm-primary" onclick="event.stopPropagation();openUniModal(${uni.id})">Details 📋</button>
+        <button class="btn-sm btn-sm-outline" onclick="event.stopPropagation();contactWhatsApp('${uni.name}')">Apply Help 💬</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function calcScholarProb(uni, ielts, budget) {
+  let prob = uni.scholarship;
+  if(ielts && ielts >= uni.ielts + 1) prob = Math.min(95, prob + 15);
+  else if(ielts && ielts < uni.ielts) prob = Math.max(5, prob - 20);
+  if(budget !== null && budget > 0 && uni.tuition > budget) prob = Math.max(10, prob - 20);
+  return Math.round(prob);
+}
+
+// FEATURED 6
+function renderFeatured() {
+  const grid = document.getElementById('featuredGrid');
+  grid.innerHTML = UNIVERSITIES.slice(0,6).map(u => renderUniCard(u)).join('');
+}
+
+// ALL UNIS
+let filteredUnis = [...UNIVERSITIES];
+function renderAllUnis() {
+  const grid = document.getElementById('allUniGrid');
+  const ielts = parseFloat(document.getElementById('filterIelts').value) || null;
+  const budget = parseInt(document.getElementById('filterBudget').value) || null;
+  grid.innerHTML = filteredUnis.map(u => renderUniCard(u, true, ielts, budget)).join('');
+  document.getElementById('uniCount').textContent = `Showing ${filteredUnis.length} universities`;
+}
+
+function applyFilters() {
+  const country = document.getElementById('filterCountry').value;
+  const degree = document.getElementById('filterDegree').value;
+  const ielts = parseFloat(document.getElementById('filterIelts').value) || null;
+  const budget = parseInt(document.getElementById('filterBudget').value) || null;
+  const sort = document.getElementById('filterSort').value;
+  filteredUnis = UNIVERSITIES.filter(u => {
+    if(country && u.country !== country) return false;
+    if(ielts && u.ielts > ielts) return false;
+    if(budget && budget > 0 && u.tuition > budget) return false;
+    return true;
+  });
+  if(sort === 'rank') filteredUnis.sort((a,b) => a.rank - b.rank);
+  else if(sort === 'acceptance') filteredUnis.sort((a,b) => b.acceptance - a.acceptance);
+  else if(sort === 'scholarship') filteredUnis.sort((a,b) => b.scholarship - a.scholarship);
+  renderAllUnis();
+}
+
+function resetFilters() {
+  document.getElementById('filterCountry').value = '';
+  document.getElementById('filterDegree').value = '';
+  document.getElementById('filterIelts').value = '';
+  document.getElementById('filterBudget').value = '';
+  document.getElementById('filterSort').value = 'rank';
+  filteredUnis = [...UNIVERSITIES];
+  renderAllUnis();
+}
+
+// ===========================
+// MODAL
+// ===========================
+function openUniModal(id) {
+  const uni = UNIVERSITIES.find(u => u.id === id);
+  if(!uni) return;
+  const modal = document.getElementById('modalContent');
+  modal.innerHTML = `
+    <div class="modal-hero">
+      <img src="${uni.image}" alt="${uni.name}" onerror="this.style.background='linear-gradient(135deg,#1a3a6b,#0f7b6c)'">
+      <div class="modal-hero-overlay"></div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-hero-content">
+        <div class="modal-title">${uni.name}</div>
+        <div class="modal-location">📍 ${uni.city} &nbsp;|&nbsp; ${uni.flag} ${uni.country}</div>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-verify">
+        <span class="verify-badge verify-green">✔ Official Data Verified 2026</span>
+        <span class="verify-badge verify-blue">🎓 Accredited Institution</span>
+        <span class="verify-badge verify-green">QS Rank #${uni.rank}</span>
+      </div>
+      <div class="modal-tabs">
+        <button class="modal-tab active" onclick="switchTab('overview','${id}')">Overview</button>
+        <button class="modal-tab" onclick="switchTab('scholarships','${id}')">Scholarships</button>
+        <button class="modal-tab" onclick="switchTab('requirements','${id}')">Requirements</button>
+        <button class="modal-tab" onclick="switchTab('visa','${id}')">Visa & Work</button>
+        <button class="modal-tab" onclick="switchTab('careers','${id}')">Careers</button>
+      </div>
+      <div class="tab-content active" id="tab-overview">
+        <div class="info-grid">
+          <div class="info-box"><div class="info-box-icon">🏆</div><div class="info-box-val">#${uni.rank}</div><div class="info-box-key">QS World Ranking 2026</div></div>
+          <div class="info-box"><div class="info-box-icon">📊</div><div class="info-box-val">${uni.acceptance}%</div><div class="info-box-key">Acceptance Rate</div></div>
+          <div class="info-box"><div class="info-box-icon">💰</div><div class="info-box-val">$${uni.tuition.toLocaleString()}</div><div class="info-box-key">Annual Tuition</div></div>
+          <div class="info-box"><div class="info-box-icon">🏠</div><div class="info-box-val">$${uni.livingCost}/mo</div><div class="info-box-key">Cost of Living</div></div>
+          <div class="info-box"><div class="info-box-icon">📝</div><div class="info-box-val">${uni.ielts}+</div><div class="info-box-key">IELTS Minimum</div></div>
+          <div class="info-box"><div class="info-box-icon">🎓</div><div class="info-box-val">${uni.scholarship}%</div><div class="info-box-key">Financial Aid Rate</div></div>
+          <div class="info-box"><div class="info-box-icon">📅</div><div class="info-box-val">${uni.deadline.fall}</div><div class="info-box-key">Fall Deadline</div></div>
+          <div class="info-box"><div class="info-box-icon">💼</div><div class="info-box-val">${uni.employability}%</div><div class="info-box-key">Employment Rate</div></div>
+        </div>
+        <div style="margin-bottom:16px">
+          <strong>Programs Available:</strong>
+          <div class="uni-tags" style="margin-top:8px">${uni.programs.map(p=>`<span class="tag tag-blue">${p}</span>`).join('')}</div>
+        </div>
+        <div style="font-size:14px;color:var(--gray);line-height:1.6;padding:12px;background:var(--cream);border-radius:10px">
+          <strong>Accreditation:</strong> ${uni.accreditation} &nbsp;|&nbsp; <strong>Internships:</strong> ${uni.internships ? '✅ Available' : '❌ N/A'} &nbsp;|&nbsp; <strong>Visa Type:</strong> ${uni.visa}
+        </div>
+      </div>
+      <div class="tab-content" id="tab-scholarships">
+        ${uni.scholarships.map(s=>`
+          <div class="scholarship-card">
+            <div class="scholarship-name">🏆 ${s.name}</div>
+            <div class="scholarship-amount">${s.amount}</div>
+            <div class="scholarship-detail">${s.details}</div>
+          </div>
+          <div style="margin-bottom:20px">
+            <strong style="font-size:14px">Requirements:</strong>
+            <ul class="req-list" style="margin-top:8px">
+              ${s.requirements.map(r=>`<li class="req-item"><span class="req-icon">✓</span>${r}</li>`).join('')}
+            </ul>
+          </div>
+        `).join('')}
+        <div style="background:var(--teal-light);border-radius:12px;padding:16px;font-size:14px;color:var(--teal)">
+          💡 <strong>Bright Full Scholarship tip:</strong> Apply early, maintain GPA >${uni.gpa}, get strong recommendation letters, and write a compelling motivation letter about your long-term impact goals.
+        </div>
+      </div>
+      <div class="tab-content" id="tab-requirements">
+        <ul class="req-list">
+          <li class="req-item"><span class="req-icon">📊</span><div><strong>GPA:</strong> ${uni.gpa}+ (on 4.0 scale)</div></li>
+          <li class="req-item"><span class="req-icon">📝</span><div><strong>IELTS:</strong> ${uni.ielts}+ overall (all bands min 6.0)</div></li>
+          <li class="req-item"><span class="req-icon">📄</span><div><strong>Documents:</strong> Transcripts, Diplomas, Passport, CV, Motivation Letter</div></li>
+          <li class="req-item"><span class="req-icon">📩</span><div><strong>Recommendations:</strong> 2-3 letters (academic or professional)</div></li>
+          <li class="req-item"><span class="req-icon">🎯</span><div><strong>Statement of Purpose:</strong> 500-1000 words, specific research/career goals</div></li>
+          <li class="req-item"><span class="req-icon">💳</span><div><strong>Application Fee:</strong> $50-$90 (waivers available for financial hardship)</div></li>
+          <li class="req-item"><span class="req-icon">🔬</span><div><strong>Research/Work Experience:</strong> Strongly recommended for Master's/PhD</div></li>
+          <li class="req-item"><span class="req-icon">🏆</span><div><strong>Awards/Publications:</strong> Significant advantage for competitive programs</div></li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-visa">
+        <div class="info-grid">
+          <div class="info-box"><div class="info-box-icon">🛂</div><div class="info-box-val">${uni.visa}</div><div class="info-box-key">Visa Type</div></div>
+          <div class="info-box"><div class="info-box-icon">💼</div><div class="info-box-val">${uni.workAllowed}</div><div class="info-box-key">Work Allowance</div></div>
+          <div class="info-box"><div class="info-box-icon">🏠</div><div class="info-box-val">$${uni.livingCost}/mo</div><div class="info-box-key">Estimated Living Cost</div></div>
+        </div>
+        <ul class="req-list">
+          <li class="req-item"><span class="req-icon">1️⃣</span>Receive acceptance letter from ${uni.name}</li>
+          <li class="req-item"><span class="req-icon">2️⃣</span>Complete enrollment and pay deposit</li>
+          <li class="req-item"><span class="req-icon">3️⃣</span>Receive I-20 / CAS / acceptance proof</li>
+          <li class="req-item"><span class="req-icon">4️⃣</span>Pay SEVIS/visa fee and complete application</li>
+          <li class="req-item"><span class="req-icon">5️⃣</span>Schedule and attend visa interview</li>
+          <li class="req-item"><span class="req-icon">6️⃣</span>Receive visa and book travel</li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-careers">
+        <div class="info-grid">
+          <div class="info-box"><div class="info-box-icon">💼</div><div class="info-box-val">${uni.employability}%</div><div class="info-box-key">Employment Rate</div></div>
+          <div class="info-box"><div class="info-box-icon">🔬</div><div class="info-box-val">${uni.internships ? 'Yes' : 'No'}</div><div class="info-box-key">Internship Programs</div></div>
+        </div>
+        <ul class="req-list">
+          <li class="req-item"><span class="req-icon">🏢</span>Career center with industry connections</li>
+          <li class="req-item"><span class="req-icon">🌐</span>Global alumni network (100,000+ members)</li>
+          <li class="req-item"><span class="req-icon">💡</span>On-campus recruiting by Fortune 500 companies</li>
+          <li class="req-item"><span class="req-icon">🎯</span>Post-study work opportunities available</li>
+        </ul>
+        <button class="apply-btn" onclick="contactWhatsApp('${uni.name.replace(/'/g, "\\'")}')">💬 Get Help Applying to ${uni.short}</button>
+      </div>
+    </div>
+  `;
+  document.getElementById('uniModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function switchTab(tab, uniId) {
+  document.querySelectorAll('.modal-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-'+tab).classList.add('active');
+  event.target.classList.add('active');
+}
+
+function closeModal() {
+  document.getElementById('uniModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeModalOutside(e) {
+  if(e.target === document.getElementById('uniModal')) closeModal();
+}
+
+// ===========================
+// COUNTRIES
+// ===========================
+function renderCountries() {
+  const grid = document.getElementById('countryGrid');
+  grid.innerHTML = COUNTRIES.map(c => `
+    <div class="country-card">
+      <div class="country-header">
+        <div class="country-flag">${c.flag}</div>
+        <div>
+          <div class="country-name">${c.name}</div>
+          <div class="country-visa" style="color:var(--teal);font-size:12px">🛂 ${c.visa}</div>
+        </div>
+      </div>
+      <div class="country-body">
+        <div class="country-stat-row"><span class="country-stat-key">💰 Tuition/year</span><span class="country-stat-val">${c.tuitionRange}</span></div>
+        <div class="country-stat-row"><span class="country-stat-key">🏠 Living cost</span><span class="country-stat-val">${c.living}</span></div>
+        <div class="country-stat-row"><span class="country-stat-key">💼 Part-time work</span><span class="country-stat-val">${c.partTime}</span></div>
+        <div class="country-stat-row"><span class="country-stat-key">🌐 Language</span><span class="country-stat-val">${c.language}</span></div>
+        <div class="country-stat-row"><span class="country-stat-key">🎓 After graduation</span><span class="country-stat-val">${c.postGrad}</span></div>
+        <div style="margin-top:12px;padding:8px;background:var(--teal-light);border-radius:8px;font-size:12px;color:var(--teal)">
+          📋 <strong>Visa process:</strong> ${c.visaProcess}
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ===========================
+// CALCULATOR
+// ===========================
+function populateCalcDropdown() {
+  const sel = document.getElementById('calcUni');
+  if(sel.options.length > 1) return;
+  UNIVERSITIES.forEach(u => {
+    const opt = document.createElement('option');
+    opt.value = u.id;
+    opt.textContent = `#${u.rank} ${u.name}`;
+    sel.appendChild(opt);
+  });
+}
+
+function updateCalcProgress() {
+  const fields = ['calcUni','calcDegree','calcGpa','calcIelts','calcActivities','calcRec'];
+  const filled = fields.filter(f => document.getElementById(f).value).length;
+  const pct = Math.round(filled/fields.length*100);
+  document.getElementById('progressFill').style.width = pct+'%';
+  document.getElementById('progressPct').textContent = pct+'%';
+  document.getElementById('progressLabel').textContent = `${currentLang==='ru'?'Вопрос':currentLang==='ky'?'Суроо':'Question'} ${filled} of ${fields.length}`;
+}
+
+function recalc() {
+  const uniId = parseInt(document.getElementById('calcUni').value);
+  const gpa = parseFloat(document.getElementById('calcGpa').value);
+  const ielts = parseFloat(document.getElementById('calcIelts').value);
+  const activities = parseInt(document.getElementById('calcActivities').value);
+  const rec = parseInt(document.getElementById('calcRec').value);
+  const degree = document.getElementById('calcDegree').value;
+  if(!uniId || !gpa || !ielts || !activities || !rec || !degree) return;
+  const uni = UNIVERSITIES.find(u => u.id === uniId);
+  if(!uni) return;
+
+  // Score calculation
+  let score = 0;
+  const gpaReq = degree === 'PhD' ? uni.gpa + 0.1 : degree === 'Master' ? uni.gpa : uni.gpa - 0.2;
+  if(gpa >= gpaReq + 0.3) score += 35;
+  else if(gpa >= gpaReq) score += 28;
+  else if(gpa >= gpaReq - 0.2) score += 18;
+  else score += 8;
+
+  if(ielts >= uni.ielts + 1) score += 25;
+  else if(ielts >= uni.ielts) score += 20;
+  else if(ielts >= uni.ielts - 0.5) score += 12;
+  else score += 4;
+
+  score += activities * 5;
+  score += rec * 4;
+
+  const chance = Math.min(96, Math.max(3, Math.round(score)));
+
+  document.getElementById('resultEmpty').style.display = 'none';
+  document.getElementById('resultContent').style.display = 'block';
+
+  // Ring
+  const offset = 339.3 - (339.3 * chance/100);
+  document.getElementById('chanceRing').style.strokeDashoffset = offset;
+  document.getElementById('chanceNum').textContent = chance+'%';
+  
+  const status = chance >= 75 ? 'High Chance ✅' : chance >= 50 ? 'Moderate Chance ⚠️' : chance >= 30 ? 'Low Chance ⚡' : 'Very Competitive 🎯';
+  document.getElementById('chanceStatus').textContent = status.split(' ')[0];
+  document.getElementById('resultStatus').textContent = status;
+
+  // Tips
+  const tips = [];
+  if(gpa < gpaReq) tips.push(`📊 Your GPA (${gpa}) is below ${uni.short} requirement (${gpaReq.toFixed(1)}). Write an outstanding motivation letter to compensate.`);
+  if(gpa >= gpaReq + 0.3) tips.push(`✅ Your GPA exceeds requirements — great advantage!`);
+  if(ielts < uni.ielts) tips.push(`📝 Boost your IELTS to ${uni.ielts}+ (currently ${ielts}). Focus on Writing & Speaking.`);
+  if(activities <= 2) tips.push(`🏆 Add volunteer work or leadership experience to strengthen your profile.`);
+  if(rec <= 2) tips.push(`📩 Get recommendation letters from professors who know you well.`);
+  if(chance >= 65) tips.push(`💡 Apply to ${uni.short} as your target school. Also apply to 2-3 safety schools.`);
+  tips.push(`📅 Apply by ${uni.deadline.fall} for Fall intake.`);
+  
+  const tipHtml = tips.map(t => `<li class="tip-item"><span class="tip-icon">→</span>${t}</li>`).join('');
+  document.getElementById('tipList').innerHTML = tipHtml;
+
+  // Deadlines
+  document.getElementById('deadlineList').innerHTML = `
+    <div class="deadline-item"><span>IELTS exam</span><span>6 months before</span></div>
+    <div class="deadline-item"><span>Documents ready</span><span>3 months before</span></div>
+    <div class="deadline-item"><span>Application deadline</span><span>${uni.deadline.fall}</span></div>
+    <div class="deadline-item"><span>Visa application</span><span>After admission</span></div>
+  `;
+}
+
+// ===========================
+// ROADMAP
+// ===========================
+function generateRoadmap() {
+  const country = document.getElementById('rmCountry').value;
+  const degree = document.getElementById('rmDegree').value;
+  const intake = document.getElementById('rmIntake').value;
+
+  const countryData = COUNTRIES.find(c => c.name === country) || COUNTRIES[0];
+  const isFall = intake === 'Fall';
+  const year = 2026;
+
+  const steps = isFall ? [
+    {month:`January ${year}`,task:"Take IELTS Exam",note:`Target score: ${degree==='Bachelor'?6.0:7.0}+. Register at IDP/British Council.`,color:''},
+    {month:`February ${year}`,task:"Research Universities",note:`Identify 8-12 universities in ${country}. Use this site to compare.`,color:''},
+    {month:`March ${year}`,task:"Prepare Documents",note:"Collect transcripts, diplomas, birth certificate, passport.",color:''},
+    {month:`April ${year}`,task:"Write Motivation Letter",note:"Draft and revise your statement of purpose. Get feedback.",color:'gold'},
+    {month:`May ${year}`,task:"Get Recommendation Letters",note:"Request letters from 2-3 professors or employers.",color:''},
+    {month:`June ${year}`,task:"Submit Applications",note:`Apply to all target universities. Typical deadline: Jul–Sep.`,color:'gold'},
+    {month:`August ${year}`,task:"Admission Decisions",note:"Check emails daily. Accept offer and pay deposit.",color:'coral'},
+    {month:`September ${year}`,task:"Apply for Student Visa",note:`${countryData.visaProcess}`,color:'coral'},
+    {month:`October ${year}`,task:"Book Flight & Housing",note:"Arrange accommodation, insurance, and travel.",color:''},
+    {month:`November–December ${year}`,task:"Arrive & Register",note:"Attend orientation, register courses, open bank account.",color:'gold'}
+  ] : [
+    {month:`June ${year}`,task:"Take IELTS Exam",note:`Target score: ${degree==='Bachelor'?6.0:7.0}+`,color:''},
+    {month:`July ${year}`,task:"Research Universities",note:`Find universities in ${country} with Spring intake.`,color:''},
+    {month:`August ${year}`,task:"Prepare Documents",note:"Transcripts, diplomas, recommendations.",color:''},
+    {month:`September ${year}`,task:"Write Motivation Letter",note:"Draft, revise, and perfect your SOP.",color:'gold'},
+    {month:`October ${year}`,task:"Submit Applications",note:"Apply before November deadline.",color:'gold'},
+    {month:`November ${year}`,task:"Admission Decision",note:"Review offers, accept and pay deposit.",color:'coral'},
+    {month:`December ${year}`,task:"Apply for Visa",note:`${countryData.visaProcess}`,color:'coral'},
+    {month:`January ${year+1}`,task:"Travel & Enroll",note:"Arrive, register, attend orientation.",color:''}
+  ];
+
+  const html = `<div class="timeline">${steps.map(s=>`
+    <div class="timeline-item">
+      <div class="timeline-dot ${s.color}"></div>
+      <div class="timeline-month">${s.month}</div>
+      <div class="timeline-task">${s.task}</div>
+      <div class="timeline-note">${s.note}</div>
+    </div>
+  `).join('')}</div>`;
+
+  document.getElementById('roadmapOutput').style.display = 'block';
+  document.getElementById('roadmapEmpty').style.display = 'none';
+  document.getElementById('timelineContent').innerHTML = `
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:24px;padding:16px;background:var(--teal-light);border-radius:12px">
+      <div style="font-size:24px">${COUNTRIES.find(c=>c.name===country)?.flag||'🌍'}</div>
+      <div>
+        <div style="font-weight:700;font-size:16px">${degree} in ${country} — ${intake} ${isFall?year:year} Intake</div>
+        <div style="font-size:13px;color:var(--gray)">Visa: ${countryData.visa} | Work: ${countryData.partTime}</div>
+      </div>
+    </div>
+    ${html}
+    <div style="margin-top:24px;padding:16px;background:var(--cream);border-radius:12px;font-size:14px">
+      <strong>💡 Pro Tip:</strong> This is a general timeline. For a personalized roadmap with specific universities and exact deadlines, 
+      <a href="#" onclick="contactWhatsApp()" style="color:var(--teal);font-weight:600">contact our experts on WhatsApp</a>.
+    </div>
+  `;
+}
+
+// ===========================
+// DOCUMENTS
+// ===========================
+function switchDocTab(tab) {
+  document.querySelectorAll('.doc-tab').forEach(t => t.classList.remove('active'));
+  event.target.classList.add('active');
+  ['sop','cv','visa','ielts'].forEach(t => {
+    document.getElementById('docForm'+t.charAt(0).toUpperCase()+t.slice(1)).style.display = t===tab?'block':'none';
+  });
+  document.getElementById('docPreview').style.display = 'none';
+  document.getElementById('docActions').style.display = 'none';
+}
+
+function generateSOP() {
+  const name = document.getElementById('sopName').value || 'Your Name';
+  const uni = document.getElementById('sopUni').value || 'University Name';
+  const program = document.getElementById('sopProgram').value || 'Program Name';
+  const degree = document.getElementById('sopDegree').value;
+  const why = document.getElementById('sopWhy').value || 'I am deeply passionate about this field...';
+  const goals = document.getElementById('sopGoals').value || 'I aim to contribute to...';
+
+  const text = `STATEMENT OF PURPOSE / MOTIVATION LETTER
+
+${name}
+Application for: ${degree} in ${program}
+University: ${uni}
+
+Dear Admissions Committee,
+
+It is with great enthusiasm and a deep sense of purpose that I apply for the ${degree} program in ${program} at ${uni}. My academic journey and professional experiences have cultivated a profound passion for this field, and I am confident that ${uni} represents the ideal environment in which to advance my intellectual growth.
+
+${why}
+
+My academic background has provided a solid foundation for this advanced study. I have consistently maintained high academic performance, demonstrating not only intellectual capability but also the discipline and commitment required for rigorous graduate-level work. Through my coursework and independent research projects, I have developed strong analytical skills and a methodological approach to problem-solving.
+
+${goals}
+
+The specific attributes that draw me to ${uni} include its world-renowned faculty, cutting-edge research facilities, and collaborative academic culture. I am particularly interested in contributing to and learning from the innovative research being conducted within the department.
+
+I am fully committed to making the most of this extraordinary opportunity, contributing actively to the academic community at ${uni}, and representing my home country with distinction.
+
+Thank you for your time and consideration. I look forward to the possibility of joining the exceptional community at ${uni}.
+
+Sincerely,
+${name}`;
+
+  document.getElementById('docPreview').textContent = text;
+  document.getElementById('docPreview').style.display = 'block';
+  document.getElementById('docActions').style.display = 'flex';
+}
+
+function generateCV() {
+  const name = document.getElementById('cvName').value || 'Your Name';
+  const email = document.getElementById('cvEmail').value || 'email@example.com';
+  const phone = document.getElementById('cvPhone').value || '+996 000 000 000';
+  const nat = document.getElementById('cvNationality').value || 'Kyrgyz';
+  const edu = document.getElementById('cvEdu').value || 'Bachelor degree, 2020-2024';
+  const work = document.getElementById('cvWork').value || 'Work experience...';
+  const skills = document.getElementById('cvSkills').value || 'Skills...';
+
+  const text = `EUROPASS CURRICULUM VITAE
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PERSONAL INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Name:         ${name}
+Email:        ${email}
+Phone:        ${phone}
+Nationality:  ${nat}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EDUCATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+${edu}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WORK EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+${work}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SKILLS & LANGUAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+${skills}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Generated with UniPath Global — unipath.global
+Format: Europass Standard CV 2026`;
+
+  document.getElementById('docPreview').textContent = text;
+  document.getElementById('docPreview').style.display = 'block';
+  document.getElementById('docActions').style.display = 'flex';
+}
+
+function generateVisa() {
+  const name = document.getElementById('visaName').value || 'Your Name';
+  const country = document.getElementById('visaCountry').value;
+  const uni = document.getElementById('visaUni').value || 'University Name';
+  const date = document.getElementById('visaDate').value || 'September 1, 2026';
+
+  const text = `COVER LETTER FOR STUDENT VISA APPLICATION
+
+${name}
+
+To: Embassy of ${country} / Visa Processing Center
+Re: Application for Student Visa — ${country}
+
+Dear Visa Officer,
+
+I am writing to formally apply for a Student Visa to pursue my academic studies at ${uni}, located in ${country}, commencing on ${date}.
+
+I have been officially accepted into a degree program at ${uni}. I am committed to adhering to all visa conditions during my stay, including maintaining full-time student status, complying with work restrictions, and departing ${country} upon the completion of my studies.
+
+Financial Support:
+I have secured sufficient financial resources to cover my tuition fees and living expenses for the duration of my study program, as evidenced by the supporting documents enclosed with this application.
+
+Intent to Return:
+I intend to return to my home country upon the completion of my studies. I have strong family, economic, and professional ties to my home country that ensure my return.
+
+I respectfully request that you review my application favourably and grant me the student visa required to pursue this academic opportunity.
+
+Yours sincerely,
+${name}
+
+Enclosures:
+• University acceptance letter
+• Financial statements
+• Academic transcripts
+• Proof of accommodation
+• Travel insurance
+• Passport copies`;
+
+  document.getElementById('docPreview').textContent = text;
+  document.getElementById('docPreview').style.display = 'block';
+  document.getElementById('docActions').style.display = 'flex';
+}
+
+function generateIeltsPlan() {
+  const current = parseFloat(document.getElementById('ieltsCurrentScore').value) || 5.5;
+  const target = parseFloat(document.getElementById('ieltsTarget').value) || 7.0;
+  const examDate = document.getElementById('ieltsDate').value || 'your exam date';
+  const weak = document.getElementById('ieltsWeak').value;
+  const gap = target - current;
+  const weeks = Math.ceil(gap * 8 + 8);
+
+  const text = `IELTS PREPARATION STUDY PLAN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Current Score:   ${current}
+Target Score:    ${target}
+Exam Date:       ${examDate}
+Estimated Time:  ${weeks} weeks
+Focus Area:      ${weak}
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WEEKLY SCHEDULE (Recommended)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Monday:    Listening practice (2 full sections, 45 min)
+Tuesday:   Reading practice (1 passage, note-taking)
+Wednesday: ${weak} intensive training (90 min)
+Thursday:  Grammar & Vocabulary (1 hour)
+Friday:    Writing Task 1 + Task 2 full practice
+Saturday:  Speaking mock interview (record yourself)
+Sunday:    Full practice test + analysis
+
+BAND-SPECIFIC TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✦ WRITING (Band ${target}):
+  • Use complex sentence structures (conditionals, passives)
+  • Academic vocabulary (not "good" → "advantageous")
+  • Task 2: clear thesis, 3 body paragraphs, conclusion
+  • Word count: Task 1 ≥ 150 words, Task 2 ≥ 250 words
+
+✦ SPEAKING (Band ${target}):
+  • Use filler phrases: "That's an interesting question..."
+  • Give extended answers (15-20 seconds minimum)
+  • Learn IELTS topic vocabulary: environment, technology, society
+  
+✦ READING (Band ${target}):
+  • Skim first, read questions, then scan for answers
+  • Never leave blanks; educated guessing is allowed
+  • Practice True/False/Not Given daily
+
+✦ LISTENING (Band ${target}):
+  • Predict answers before audio plays
+  • Write exactly what you hear, check spelling
+  • Focus on section 3 & 4 (academic)
+
+RECOMMENDED RESOURCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Cambridge IELTS Official Books 14-17
+• IELTS.org practice tests (free)
+• E2 IELTS YouTube channel (free)
+• British Council IELTS preparation materials
+• IELTS Liz website: ieltsliz.com
+
+Generated by UniPath Global | Good luck! 🎯`;
+
+  document.getElementById('docPreview').textContent = text;
+  document.getElementById('docPreview').style.display = 'block';
+  document.getElementById('docActions').style.display = 'flex';
+}
+
+function copyDoc() {
+  const text = document.getElementById('docPreview').textContent;
+  navigator.clipboard.writeText(text).then(() => showToast('Copied to clipboard! ✓'));
+}
+
+function sendDocWhatsApp() {
+  const text = encodeURIComponent(document.getElementById('docPreview').textContent.substring(0, 200) + '...');
+  window.open(`https://wa.me/996553373812?text=${text}`);
+}
+
+// ===========================
+// MAP
+// ===========================
+const mapPositions = [
+  {id:1,top:38,left:22},{id:2,top:40,left:18},{id:3,top:38,left:22},{id:4,top:39,left:24},
+  {id:5,top:37,left:25},{id:6,top:42,left:16},{id:7,top:38,left:26},{id:8,top:40,left:26},
+  {id:9,top:32,left:48},{id:10,top:32,left:48},{id:11,top:33,left:47},{id:12,top:33,left:47},
+  {id:13,top:33,left:48},{id:14,top:30,left:52},{id:15,top:30,left:52},{id:16,top:28,left:53},
+  {id:17,top:28,left:53},{id:18,top:32,left:52},{id:19,top:31,left:53},{id:20,top:32,left:53},
+  {id:21,top:36,left:24},{id:22,top:36,left:18},{id:23,top:37,left:26},{id:24,top:70,left:78},
+  {id:25,top:68,left:78},{id:26,top:30,left:52},{id:27,top:30,left:51},{id:28,top:31,left:52},
+  {id:29,top:55,left:76},{id:30,top:31,left:49},{id:31,top:31,left:49},{id:32,top:26,left:53},
+  {id:33,top:25,left:55},{id:34,top:42,left:80},{id:35,top:40,left:78},{id:36,top:40,left:78}
+];
+
+function renderMap() {
+  const container = document.getElementById('mapDots');
+  container.innerHTML = mapPositions.map(p => {
+    const uni = UNIVERSITIES.find(u => u.id === p.id);
+    if(!uni) return '';
+    return `<div class="map-dot" style="top:${p.top}%;left:${p.left}%" onclick="openUniModal(${uni.id})">
+      <div class="map-dot-label">${uni.short}</div>
+    </div>`;
+  }).join('');
+}
+
+// ===========================
+// WHATSAPP
+// ===========================
+function contactWhatsApp(uniName) {
+  const msg = uniName 
+    ? encodeURIComponent(`Hi! I need help applying to ${uniName}. Can you help me?`)
+    : encodeURIComponent("Hi! I need help with my university application. Can you guide me?");
+  window.open(`https://wa.me/996553373812?text=${msg}`);
+}
+
+// ===========================
+// TOAST
+// ===========================
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ===========================
+// INIT
+// ===========================
+document.addEventListener('DOMContentLoaded', () => {
+  renderFeatured();
+  populateCalcDropdown();
+});
+</script>
+</body>
+</html>
